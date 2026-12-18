@@ -2,2257 +2,867 @@
 <html lang="en">
 <head>
 <meta charset="UTF-8">
-<meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>Pratik Walunj — Full Stack MERN Developer</title>
-<meta name="description" content="Full Stack MERN Developer with 1+ year experience building production web apps. React.js, Node.js, Express.js, MongoDB.">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Pratik Walunj — Full-Stack MERN Developer in Pune, India</title>
+<meta name="description" content="Pratik Walunj is a Full-Stack MERN Developer in Pune with 1+ year of production experience: 6+ live websites and SaaS products built with React.js, Node.js, Express.js and MongoDB. Open to full-time roles and freelance projects.">
+<meta name="author" content="Pratik Walunj">
+<meta name="theme-color" content="#07070f">
+<link rel="canonical" href="https://portfolio-website-five-sage-22.vercel.app/">
+
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Pratik Walunj">
+<meta property="og:title" content="Pratik Walunj — Full-Stack MERN Developer">
+<meta property="og:description" content="I build production-ready web applications, scalable backend systems and modern digital experiences. 6+ live products across travel, automotive and finance.">
+<meta property="og:url" content="https://portfolio-website-five-sage-22.vercel.app/">
+<meta property="og:image" content="https://portfolio-website-five-sage-22.vercel.app/images/og-image.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="Pratik Walunj — Full-Stack MERN Developer, Pune, India">
+<meta property="og:locale" content="en_IN">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="Pratik Walunj — Full-Stack MERN Developer">
+<meta name="twitter:description" content="Production-ready web apps with React.js, Node.js, Express.js and MongoDB.">
+<meta name="twitter:image" content="https://portfolio-website-five-sage-22.vercel.app/images/og-image.png">
+
+<link rel="icon" href="/favicon.svg" type="image/svg+xml">
+<link rel="icon" href="/favicon-32.png" sizes="32x32" type="image/png">
+<link rel="apple-touch-icon" href="/apple-touch-icon.png">
+<link rel="manifest" href="/site.webmanifest">
+
 <link rel="preconnect" href="https://fonts.googleapis.com">
-<link href="https://fonts.googleapis.com/css2?family=Syne:wght@400;500;600;700;800&family=DM+Sans:ital,wght@0,300;0,400;0,500;1,300&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet">
-<style>
-:root {
-  --bg: #050508;
-  --bg2: #0d0d14;
-  --bg3: #12121c;
-  --surface: rgba(255,255,255,0.04);
-  --surface2: rgba(255,255,255,0.07);
-  --border: rgba(255,255,255,0.08);
-  --border2: rgba(255,255,255,0.14);
-  --text: #f0f0f8;
-  --text2: #9494b0;
-  --text3: #5a5a78;
-  --accent: #7c5cfc;
-  --accent2: #4f8eff;
-  --accent3: #a78bfa;
-  --glow: rgba(124,92,252,0.25);
-  --glow2: rgba(79,142,255,0.2);
-  --grad: linear-gradient(135deg, #7c5cfc, #4f8eff);
-  --grad2: linear-gradient(135deg, #a78bfa, #7c5cfc, #4f8eff);
-}
-*, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
-html { scroll-behavior: smooth; }
-body {
-  font-family: 'DM Sans', sans-serif;
-  background: var(--bg);
-  color: var(--text);
-  line-height: 1.6;
-  overflow-x: hidden;
-}
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Geist:wght@400;500;600&family=Geist+Mono:wght@400;500&family=Instrument+Serif:ital@1&display=swap">
+<link rel="preload" as="image" href="images/pratik-walunj-720.webp" imagesrcset="images/pratik-walunj-400.webp 400w, images/pratik-walunj-720.webp 720w" imagesizes="(min-width: 1000px) 460px, 90vw" type="image/webp">
+<link rel="stylesheet" href="css/styles.css">
+<script>document.documentElement.classList.add('js')</script>
 
-/* ---- SCROLLBAR ---- */
-::-webkit-scrollbar { width: 4px; }
-::-webkit-scrollbar-track { background: var(--bg); }
-::-webkit-scrollbar-thumb { background: var(--accent); border-radius: 2px; }
-
-/* ---- NOISE OVERLAY ---- */
-body::before {
-  content: '';
-  position: fixed;
-  inset: 0;
-  background-image: url("data:image/svg+xml,%3Csvg viewBox='0 0 256 256' xmlns='http://www.w3.org/2000/svg'%3E%3Cfilter id='noise'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='0.9' numOctaves='4' stitchTiles='stitch'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23noise)' opacity='0.03'/%3E%3C/svg%3E");
-  pointer-events: none;
-  z-index: 0;
-  opacity: 0.4;
-}
-
-/* ---- GRID LINES ---- */
-body::after {
-  content: '';
-  position: fixed;
-  inset: 0;
-  background-image: linear-gradient(rgba(124,92,252,0.03) 1px, transparent 1px), linear-gradient(90deg, rgba(124,92,252,0.03) 1px, transparent 1px);
-  background-size: 60px 60px;
-  pointer-events: none;
-  z-index: 0;
-}
-
-/* ---- NAVBAR ---- */
-nav {
-  position: fixed;
-  top: 0;
-  left: 0;
-  right: 0;
-  z-index: 100;
-  display: flex;
-  align-items: center;
-  justify-content: space-between;
-  padding: 1rem 4rem;
-  background: rgba(5,5,8,0.85);
-  backdrop-filter: blur(20px);
-  border-bottom: 1px solid var(--border);
-  transition: all 0.3s;
-}
-nav.scrolled {
-  padding: 0.75rem 4rem;
-  background: rgba(5,5,8,0.95);
-}
-.nav-logo {
-  font-family: 'Syne', sans-serif;
-  font-weight: 800;
-  font-size: 1.25rem;
-  background: var(--grad2);
-  -webkit-background-clip: text;
-  -webkit-text-fill-color: transparent;
-  letter-spacing: -0.5px;
-}
-.nav-links {
-  display: flex;
-  gap: 2rem;
-  list-style: none;
-}
-.nav-links a {
-  font-size: 0.85rem;
-  font-weight: 500;
-  color: var(--text2);
-  text-decoration: none;
-  letter-spacing: 0.5px;
-  transition: color 0.2s;
-  position: relative;
-}
-.nav-links a::after {
-  content: '';
-  position: absolute;
-  bottom: -4px;
-  left: 0;
-  width: 0;
-  height: 1.5px;
-  background: var(--grad);
-  transition: width 0.3s;
-}
-.nav-links a:hover { color: var(--text); }
-.nav-links a:hover::after { width: 100%; }
-.nav-links a.active { color: var(--accent3); }
-.nav-cta {
-  font-size: 0.8rem;
-  font-weight: 500;
-  padding: 0.5rem 1.25rem;
-  border-radius: 999px;
-  background: var(--grad);
-  color: #fff;
-  text-decoration: none;
-  box-shadow: 0 0 20px var(--glow);
-  transition: box-shadow 0.3s, transform 0.2s;
-}
-.nav-cta:hover {
-  box-shadow: 0 0 35px var(--glow);
-  transform: translateY(-1px);
-}
-.hamburger { display: none; cursor: pointer; flex-direction: column; gap: 5px; }
-.hamburger span { width: 24px; height: 2px; background: var(--text); transition: all 0.3s; border-radius: 2px; }
-
-/* ---- HERO ---- */
-#hero {
-  min-height: 100vh;
-  display: flex;
-  flex-direction: column;
-  align-items: center;
-  justify-content: center;
-  padding: 8rem 2rem 4rem;
-  position: relative;
-  text-align: center;
-  overflow: hidden;
-}
-.hero-orb {
-  position: absolute;
-  border-radius: 50%;
-  filter: blur(80px);
-  pointer-events: none;
-}
-.orb1 {
-  width: 500px; height: 500px;
-  background: radial-gradient(circle, rgba(124,92,252,0.15), transparent 70%);
-  top: 10%; left: 20%;
-  animation: float1 8s ease-in-out infinite;
-}
-.orb2 {
-  width: 400px; height: 400px;
-  background: radial-gradient(circle, rgba(79,142,255,0.12), transparent 70%);
-  top: 30%; right: 15%;
-  animation: float2 10s ease-in-out infinite;
-}
-.orb3 {
-  width: 300px; height: 300px;
-  background: radial-gradient(circle, rgba(167,139,250,0.1), transparent 70%);
-  bottom: 20%; left: 10%;
-  animation: float1 12s ease-in-out infinite reverse;
-}
-@keyframes float1 {
-  0%, 100% { transform: translate(0, 0); }
-  50% { transform: translate(30px, -40px); }
-}
-@keyframes float2 {
-  0%, 100% { transform: translate(0, 0); }
-  50% { transform: translate(-40px, 30px); }
-}
-.hero-badge {
-  display: inline-flex;
-  align-items: center;
-  gap: 0.5rem;
-  padding: 0.4rem 1rem;
-  border-radius: 999px;
-  border: 1px solid rgba(124,92,252,0.3);
-  background: rgba(124,92,252,0.08);
-  font-size: 0.78rem;
-  color: var(--accent3);
-  font-weight: 500;
-  margin-bottom: 2rem;
-  letter-spacing: 0.5px;
-  animation: fadeInUp 0.8s ease both;
-}
-.badge-dot {
-  width: 7px; height: 7px;
-  border-radius: 50%;
-  background: #22c55e;
-  box-shadow: 0 0 8px #22c55e;
-  animation: pulse 2s ease infinite;
-}
-@keyframes pulse {
-  0%, 100% { opacity: 1; transform: scale(1); }
-  50% { opacity: 0.7; transform: scale(1.3); }
-}
-.hero-name {
-  font-family: 'Syne', sans-serif;
-  font-weight: 800;
-  font-size: clamp(3rem, 8vw, 6.5rem);
-  letter-spacing: -3px;
-  line-height: 1;
-  margin-bottom: 0.5rem;
-  animation: fadeInUp 0.8s 0.1s ease both;
-}
-.hero-name span {
-  background: var(--grad2);
-  -webkit-background-clip: text;
-  -webkit-text-fill-color: transparent;
-}
-.hero-role {
-  font-family: 'Syne', sans-serif;
-  font-size: clamp(1.2rem, 3vw, 2rem);
-  font-weight: 600;
-  color: var(--text2);
-  margin-bottom: 1.5rem;
-  animation: fadeInUp 0.8s 0.2s ease both;
-}
-.typing-wrap {
-  font-family: 'JetBrains Mono', monospace;
-  font-size: 0.9rem;
-  color: var(--accent3);
-  margin-bottom: 2.5rem;
-  min-height: 1.5rem;
-  animation: fadeInUp 0.8s 0.3s ease both;
-}
-.typing-cursor { animation: blink 1s step-end infinite; }
-@keyframes blink { 0%, 100% { opacity: 1; } 50% { opacity: 0; } }
-.hero-desc {
-  max-width: 580px;
-  color: var(--text2);
-  font-size: 1rem;
-  line-height: 1.75;
-  margin: 0 auto 3rem;
-  animation: fadeInUp 0.8s 0.4s ease both;
-}
-.hero-btns {
-  display: flex;
-  gap: 1rem;
-  justify-content: center;
-  flex-wrap: wrap;
-  animation: fadeInUp 0.8s 0.5s ease both;
-}
-.btn-primary {
-  display: inline-flex;
-  align-items: center;
-  gap: 0.5rem;
-  padding: 0.75rem 2rem;
-  border-radius: 999px;
-  background: var(--grad);
-  color: #fff;
-  font-weight: 500;
-  font-size: 0.9rem;
-  text-decoration: none;
-  box-shadow: 0 0 30px var(--glow), 0 0 60px rgba(124,92,252,0.1);
-  transition: all 0.3s;
-  border: none;
-  cursor: pointer;
-}
-.btn-primary:hover {
-  box-shadow: 0 0 50px var(--glow), 0 0 80px rgba(124,92,252,0.15);
-  transform: translateY(-2px);
-}
-.btn-secondary {
-  display: inline-flex;
-  align-items: center;
-  gap: 0.5rem;
-  padding: 0.75rem 2rem;
-  border-radius: 999px;
-  background: transparent;
-  color: var(--text);
-  font-weight: 500;
-  font-size: 0.9rem;
-  text-decoration: none;
-  border: 1px solid var(--border2);
-  transition: all 0.3s;
-  cursor: pointer;
-}
-.btn-secondary:hover {
-  background: var(--surface2);
-  border-color: var(--accent);
-  color: var(--accent3);
-}
-.hero-socials {
-  display: flex;
-  gap: 1rem;
-  justify-content: center;
-  margin-top: 2.5rem;
-  animation: fadeInUp 0.8s 0.6s ease both;
-}
-.social-link {
-  width: 42px; height: 42px;
-  border-radius: 50%;
-  border: 1px solid var(--border);
-  display: flex;
-  align-items: center;
-  justify-content: center;
-  color: var(--text2);
-  text-decoration: none;
-  font-size: 1rem;
-  transition: all 0.3s;
-  background: var(--surface);
-}
-.social-link:hover {
-  border-color: var(--accent);
-  color: var(--accent3);
-  background: rgba(124,92,252,0.1);
-  transform: translateY(-3px);
-  box-shadow: 0 8px 20px var(--glow);
-}
-.scroll-indicator {
-  position: absolute;
-  bottom: 2rem;
-  left: 50%;
-  transform: translateX(-50%);
-  display: flex;
-  flex-direction: column;
-  align-items: center;
-  gap: 0.5rem;
-  color: var(--text3);
-  font-size: 0.75rem;
-  letter-spacing: 1px;
-  animation: fadeIn 1s 1s ease both;
-}
-.scroll-line {
-  width: 1px;
-  height: 40px;
-  background: linear-gradient(to bottom, transparent, var(--accent3));
-  animation: scrollLine 2s ease infinite;
-}
-@keyframes scrollLine {
-  0% { transform: scaleY(0); transform-origin: top; }
-  50% { transform: scaleY(1); transform-origin: top; }
-  51% { transform: scaleY(1); transform-origin: bottom; }
-  100% { transform: scaleY(0); transform-origin: bottom; }
-}
-.hero-stats {
-  display: flex;
-  gap: 3rem;
-  justify-content: center;
-  flex-wrap: wrap;
-  margin-top: 4rem;
-  padding-top: 3rem;
-  border-top: 1px solid var(--border);
-  width: 100%;
-  max-width: 700px;
-  animation: fadeInUp 0.8s 0.7s ease both;
-}
-.stat-item { text-align: center; }
-.stat-num {
-  font-family: 'Syne', sans-serif;
-  font-size: 2rem;
-  font-weight: 800;
-  background: var(--grad);
-  -webkit-background-clip: text;
-  -webkit-text-fill-color: transparent;
-}
-.stat-label { font-size: 0.78rem; color: var(--text3); letter-spacing: 0.5px; margin-top: 2px; }
-
-/* ---- SECTIONS ---- */
-section {
-  position: relative;
-  z-index: 1;
-}
-.section-inner {
-  max-width: 1100px;
-  margin: 0 auto;
-  padding: 6rem 2rem;
-}
-.section-tag {
-  display: inline-flex;
-  align-items: center;
-  gap: 0.5rem;
-  font-family: 'JetBrains Mono', monospace;
-  font-size: 0.75rem;
-  color: var(--accent);
-  text-transform: uppercase;
-  letter-spacing: 2px;
-  margin-bottom: 1rem;
-}
-.section-tag::before {
-  content: '';
-  width: 20px;
-  height: 1px;
-  background: var(--accent);
-}
-h2.section-title {
-  font-family: 'Syne', sans-serif;
-  font-weight: 700;
-  font-size: clamp(2rem, 4vw, 3rem);
-  letter-spacing: -1.5px;
-  margin-bottom: 1rem;
-  line-height: 1.1;
-}
-h2.section-title span {
-  background: var(--grad);
-  -webkit-background-clip: text;
-  -webkit-text-fill-color: transparent;
-}
-.section-sub {
-  color: var(--text2);
-  font-size: 1rem;
-  max-width: 540px;
-  line-height: 1.7;
-}
-
-/* ---- ABOUT ---- */
-#about { background: var(--bg2); }
-.about-grid {
-  display: grid;
-  grid-template-columns: 1fr 1.4fr;
-  gap: 5rem;
-  align-items: center;
-}
-.about-img-wrap {
-  position: relative;
-}
-.about-avatar {
-  width: 100%;
-  aspect-ratio: 1;
-  border-radius: 24px;
-  background: linear-gradient(135deg, var(--bg3), var(--bg2));
-  border: 1px solid var(--border);
-  display: flex;
-  align-items: center;
-  justify-content: center;
-  font-family: 'Syne', sans-serif;
-  font-size: 6rem;
-  font-weight: 800;
-  background: var(--grad2);
-  -webkit-background-clip: text;
-  -webkit-text-fill-color: transparent;
-  overflow: hidden;
-  position: relative;
-  max-width: 360px;
-}
-.about-avatar::before {
-  content: '';
-  position: absolute;
-  inset: 0;
-  background: var(--bg3);
-  border-radius: 24px;
-  border: 1px solid var(--border);
-}
-.avatar-initials {
-  position: relative;
-  z-index: 1;
-  font-family: 'Syne', sans-serif;
-  font-size: 5rem;
-  font-weight: 800;
-  background: var(--grad2);
-  -webkit-background-clip: text;
-  -webkit-text-fill-color: transparent;
-}
-.about-corner {
-  position: absolute;
-  bottom: -20px;
-  right: -20px;
-  width: 100px;
-  height: 100px;
-  border-radius: 20px;
-  background: var(--grad);
-  display: flex;
-  align-items: center;
-  justify-content: center;
-  flex-direction: column;
-  box-shadow: 0 0 40px var(--glow);
-}
-.about-corner .num {
-  font-family: 'Syne', sans-serif;
-  font-weight: 800;
-  font-size: 1.8rem;
-  color: #fff;
-  line-height: 1;
-}
-.about-corner .lbl { font-size: 0.65rem; color: rgba(255,255,255,0.7); text-align: center; }
-.about-text h3 {
-  font-family: 'Syne', sans-serif;
-  font-weight: 700;
-  font-size: 1.6rem;
-  margin-bottom: 1.25rem;
-  letter-spacing: -0.5px;
-}
-.about-text p {
-  color: var(--text2);
-  line-height: 1.8;
-  margin-bottom: 1.25rem;
-}
-.about-chips {
-  display: flex;
-  flex-wrap: wrap;
-  gap: 0.5rem;
-  margin-top: 1.5rem;
-}
-.chip {
-  padding: 0.3rem 0.85rem;
-  border-radius: 999px;
-  border: 1px solid var(--border2);
-  font-size: 0.78rem;
-  color: var(--text2);
-  background: var(--surface);
-  transition: all 0.2s;
-}
-.chip:hover {
-  border-color: var(--accent);
-  color: var(--accent3);
-  background: rgba(124,92,252,0.08);
-}
-.about-edu {
-  margin-top: 2rem;
-  padding: 1.25rem;
-  border-radius: 16px;
-  background: var(--surface);
-  border: 1px solid var(--border);
-}
-.edu-item {
-  display: flex;
-  gap: 1rem;
-  align-items: flex-start;
-  padding: 0.5rem 0;
-}
-.edu-dot {
-  width: 8px;
-  height: 8px;
-  border-radius: 50%;
-  background: var(--accent);
-  margin-top: 6px;
-  flex-shrink: 0;
-}
-.edu-title { font-size: 0.88rem; font-weight: 500; }
-.edu-sub { font-size: 0.78rem; color: var(--text2); }
-
-/* ---- SKILLS ---- */
-#skills { background: var(--bg); }
-.skills-tabs {
-  display: flex;
-  gap: 0.5rem;
-  flex-wrap: wrap;
-  margin-bottom: 2.5rem;
-  border-bottom: 1px solid var(--border);
-  padding-bottom: 1rem;
-}
-.tab-btn {
-  padding: 0.4rem 1rem;
-  border-radius: 999px;
-  border: 1px solid transparent;
-  font-size: 0.82rem;
-  font-weight: 500;
-  cursor: pointer;
-  background: transparent;
-  color: var(--text2);
-  transition: all 0.2s;
-}
-.tab-btn.active, .tab-btn:hover {
-  border-color: var(--accent);
-  color: var(--accent3);
-  background: rgba(124,92,252,0.08);
-}
-.skills-grid {
-  display: grid;
-  grid-template-columns: repeat(auto-fill, minmax(130px, 1fr));
-  gap: 1rem;
-}
-.skill-card {
-  padding: 1.25rem;
-  border-radius: 16px;
-  background: var(--surface);
-  border: 1px solid var(--border);
-  text-align: center;
-  transition: all 0.3s;
-  cursor: default;
-  position: relative;
-  overflow: hidden;
-}
-.skill-card::before {
-  content: '';
-  position: absolute;
-  inset: 0;
-  background: var(--grad);
-  opacity: 0;
-  transition: opacity 0.3s;
-}
-.skill-card:hover {
-  border-color: var(--accent);
-  transform: translateY(-4px);
-  box-shadow: 0 12px 30px var(--glow);
-}
-.skill-card:hover::before { opacity: 0.05; }
-.skill-icon {
-  font-size: 1.8rem;
-  margin-bottom: 0.5rem;
-  position: relative;
-}
-.skill-name {
-  font-size: 0.8rem;
-  font-weight: 500;
-  color: var(--text);
-  position: relative;
-}
-.skill-level {
-  font-size: 0.7rem;
-  color: var(--accent3);
-  margin-top: 3px;
-  position: relative;
-}
-
-/* ---- EXPERIENCE ---- */
-#experience { background: var(--bg2); }
-.timeline {
-  position: relative;
-  padding-left: 2rem;
-}
-.timeline::before {
-  content: '';
-  position: absolute;
-  left: 0;
-  top: 10px;
-  bottom: 10px;
-  width: 1px;
-  background: linear-gradient(to bottom, var(--accent), var(--accent2), transparent);
-}
-.timeline-item {
-  position: relative;
-  padding: 0 0 3.5rem 3rem;
-  opacity: 0;
-  transform: translateX(-20px);
-  transition: all 0.6s ease;
-}
-.timeline-item.visible {
-  opacity: 1;
-  transform: translateX(0);
-}
-.timeline-dot {
-  position: absolute;
-  left: -0.5rem;
-  top: 4px;
-  width: 16px;
-  height: 16px;
-  border-radius: 50%;
-  background: var(--grad);
-  box-shadow: 0 0 20px var(--glow);
-  border: 2px solid var(--bg);
-}
-.timeline-dot.active {
-  animation: pulseRing 2s ease infinite;
-}
-@keyframes pulseRing {
-  0% { box-shadow: 0 0 0 0 rgba(124,92,252,0.4); }
-  70% { box-shadow: 0 0 0 12px rgba(124,92,252,0); }
-  100% { box-shadow: 0 0 0 0 rgba(124,92,252,0); }
-}
-.timeline-header {
-  display: flex;
-  align-items: flex-start;
-  justify-content: space-between;
-  gap: 1rem;
-  flex-wrap: wrap;
-  margin-bottom: 0.75rem;
-}
-.timeline-role {
-  font-family: 'Syne', sans-serif;
-  font-weight: 700;
-  font-size: 1.25rem;
-  letter-spacing: -0.5px;
-}
-.timeline-company {
-  color: var(--accent3);
-  font-size: 0.9rem;
-  font-weight: 500;
-}
-.timeline-date {
-  font-family: 'JetBrains Mono', monospace;
-  font-size: 0.75rem;
-  color: var(--accent);
-  padding: 0.3rem 0.85rem;
-  border-radius: 999px;
-  border: 1px solid rgba(124,92,252,0.3);
-  background: rgba(124,92,252,0.06);
-  white-space: nowrap;
-}
-.timeline-achievements {
-  list-style: none;
-  margin-top: 1rem;
-  display: flex;
-  flex-direction: column;
-  gap: 0.5rem;
-}
-.timeline-achievements li {
-  display: flex;
-  gap: 0.75rem;
-  font-size: 0.9rem;
-  color: var(--text2);
-  align-items: flex-start;
-}
-.timeline-achievements li::before {
-  content: '▸';
-  color: var(--accent);
-  flex-shrink: 0;
-  margin-top: 1px;
-}
-.exp-tags {
-  display: flex;
-  flex-wrap: wrap;
-  gap: 0.4rem;
-  margin-top: 1rem;
-}
-.exp-tag {
-  font-family: 'JetBrains Mono', monospace;
-  font-size: 0.7rem;
-  padding: 0.2rem 0.6rem;
-  border-radius: 6px;
-  background: rgba(124,92,252,0.1);
-  color: var(--accent3);
-  border: 1px solid rgba(124,92,252,0.2);
-}
-
-/* ---- PROJECTS ---- */
-#projects { background: var(--bg); }
-.projects-grid {
-  display: grid;
-  grid-template-columns: repeat(auto-fill, minmax(320px, 1fr));
-  gap: 1.5rem;
-}
-.project-card {
-  border-radius: 20px;
-  background: var(--surface);
-  border: 1px solid var(--border);
-  overflow: hidden;
-  transition: all 0.3s;
-  position: relative;
-}
-.project-card:hover {
-  border-color: rgba(124,92,252,0.4);
-  transform: translateY(-6px);
-  box-shadow: 0 20px 60px rgba(124,92,252,0.1);
-}
-.project-gradient {
-  height: 180px;
-  display: flex;
-  align-items: center;
-  justify-content: center;
-  position: relative;
-  overflow: hidden;
-}
-.project-gradient::after {
-  content: '';
-  position: absolute;
-  inset: 0;
-  background: linear-gradient(to bottom, transparent 50%, var(--surface));
-}
-.project-emoji {
-  font-size: 3.5rem;
-  position: relative;
-  z-index: 1;
-}
-.project-body {
-  padding: 1.5rem;
-}
-.project-title {
-  font-family: 'Syne', sans-serif;
-  font-weight: 700;
-  font-size: 1.1rem;
-  margin-bottom: 0.5rem;
-  letter-spacing: -0.3px;
-}
-.project-desc {
-  font-size: 0.87rem;
-  color: var(--text2);
-  line-height: 1.65;
-  margin-bottom: 1.25rem;
-}
-.project-tech {
-  display: flex;
-  flex-wrap: wrap;
-  gap: 0.35rem;
-  margin-bottom: 1.25rem;
-}
-.tech-badge {
-  font-family: 'JetBrains Mono', monospace;
-  font-size: 0.68rem;
-  padding: 0.2rem 0.55rem;
-  border-radius: 6px;
-  background: var(--surface2);
-  color: var(--text2);
-  border: 1px solid var(--border);
-}
-.project-links {
-  display: flex;
-  gap: 0.75rem;
-}
-.proj-btn {
-  flex: 1;
-  display: flex;
-  align-items: center;
-  justify-content: center;
-  gap: 0.4rem;
-  padding: 0.55rem 1rem;
-  border-radius: 10px;
-  font-size: 0.8rem;
-  font-weight: 500;
-  text-decoration: none;
-  transition: all 0.2s;
-  cursor: pointer;
-  border: none;
-}
-.proj-btn-primary {
-  background: var(--grad);
-  color: #fff;
-  box-shadow: 0 4px 15px var(--glow);
-}
-.proj-btn-primary:hover {
-  box-shadow: 0 8px 25px var(--glow);
-  transform: translateY(-1px);
-}
-.proj-btn-ghost {
-  background: var(--surface2);
-  color: var(--text2);
-  border: 1px solid var(--border);
-}
-.proj-btn-ghost:hover {
-  border-color: var(--accent);
-  color: var(--accent3);
-  background: rgba(124,92,252,0.08);
-}
-.featured-badge {
-  position: absolute;
-  top: 1rem;
-  right: 1rem;
-  font-size: 0.68rem;
-  font-weight: 600;
-  padding: 0.25rem 0.7rem;
-  border-radius: 999px;
-  background: var(--grad);
-  color: #fff;
-  z-index: 2;
-  letter-spacing: 0.5px;
-}
-
-/* ---- GITHUB ---- */
-#github { background: var(--bg2); }
-.github-card {
-  padding: 2.5rem;
-  border-radius: 20px;
-  background: var(--surface);
-  border: 1px solid var(--border);
-  text-align: center;
-}
-.gh-stats-grid {
-  display: grid;
-  grid-template-columns: repeat(auto-fit, minmax(160px, 1fr));
-  gap: 1rem;
-  margin: 2rem 0;
-}
-.gh-stat {
-  padding: 1.5rem;
-  border-radius: 16px;
-  background: var(--bg3);
-  border: 1px solid var(--border);
-  transition: all 0.3s;
-}
-.gh-stat:hover {
-  border-color: var(--accent);
-  box-shadow: 0 8px 25px var(--glow);
-  transform: translateY(-3px);
-}
-.gh-stat-num {
-  font-family: 'Syne', sans-serif;
-  font-weight: 800;
-  font-size: 2rem;
-  background: var(--grad);
-  -webkit-background-clip: text;
-  -webkit-text-fill-color: transparent;
-}
-.gh-stat-label {
-  font-size: 0.8rem;
-  color: var(--text3);
-  margin-top: 4px;
-}
-.contrib-graph {
-  margin: 2rem 0;
-  padding: 1.5rem;
-  border-radius: 16px;
-  background: var(--bg3);
-  border: 1px solid var(--border);
-  overflow: hidden;
-}
-.contrib-grid {
-  display: grid;
-  grid-template-columns: repeat(52, 1fr);
-  gap: 3px;
-}
-.contrib-cell {
-  aspect-ratio: 1;
-  border-radius: 2px;
-  background: var(--bg2);
-}
-.contrib-cell.l1 { background: rgba(124,92,252,0.15); }
-.contrib-cell.l2 { background: rgba(124,92,252,0.35); }
-.contrib-cell.l3 { background: rgba(124,92,252,0.6); }
-.contrib-cell.l4 { background: var(--accent); }
-.lang-bars {
-  display: flex;
-  flex-direction: column;
-  gap: 0.75rem;
-  margin-top: 1.5rem;
-}
-.lang-item {
-  display: flex;
-  align-items: center;
-  gap: 1rem;
-}
-.lang-name { font-size: 0.82rem; color: var(--text2); width: 100px; text-align: right; }
-.lang-bar-wrap {
-  flex: 1;
-  height: 6px;
-  border-radius: 999px;
-  background: var(--surface2);
-  overflow: hidden;
-}
-.lang-bar {
-  height: 100%;
-  border-radius: 999px;
-  background: var(--grad);
-  transition: width 1.5s cubic-bezier(0.4, 0, 0.2, 1);
-  width: 0;
-}
-.lang-bar.visible { width: var(--w); }
-.lang-pct { font-size: 0.75rem; color: var(--text3); width: 35px; }
-
-/* ---- SERVICES ---- */
-#services { background: var(--bg); }
-.services-grid {
-  display: grid;
-  grid-template-columns: repeat(auto-fill, minmax(280px, 1fr));
-  gap: 1.25rem;
-}
-.service-card {
-  padding: 2rem;
-  border-radius: 20px;
-  background: var(--surface);
-  border: 1px solid var(--border);
-  transition: all 0.3s;
-  position: relative;
-  overflow: hidden;
-}
-.service-card::before {
-  content: '';
-  position: absolute;
-  top: 0;
-  left: 0;
-  right: 0;
-  height: 2px;
-  background: var(--grad);
-  transform: scaleX(0);
-  transition: transform 0.3s;
-  transform-origin: left;
-}
-.service-card:hover::before { transform: scaleX(1); }
-.service-card:hover {
-  border-color: rgba(124,92,252,0.3);
-  transform: translateY(-4px);
-  box-shadow: 0 16px 45px rgba(124,92,252,0.08);
-}
-.service-icon {
-  font-size: 2rem;
-  margin-bottom: 1.25rem;
-}
-.service-title {
-  font-family: 'Syne', sans-serif;
-  font-weight: 700;
-  font-size: 1.1rem;
-  margin-bottom: 0.75rem;
-}
-.service-desc {
-  font-size: 0.87rem;
-  color: var(--text2);
-  line-height: 1.7;
-}
-.service-items {
-  list-style: none;
-  margin-top: 1.25rem;
-  display: flex;
-  flex-direction: column;
-  gap: 0.4rem;
-}
-.service-items li {
-  font-size: 0.82rem;
-  color: var(--text2);
-  display: flex;
-  align-items: center;
-  gap: 0.5rem;
-}
-.service-items li::before {
-  content: '';
-  width: 5px;
-  height: 5px;
-  border-radius: 50%;
-  background: var(--accent);
-  flex-shrink: 0;
-}
-
-/* ---- CONTACT ---- */
-#contact { background: var(--bg2); }
-.contact-grid {
-  display: grid;
-  grid-template-columns: 1fr 1.3fr;
-  gap: 4rem;
-  align-items: start;
-}
-.contact-info h3 {
-  font-family: 'Syne', sans-serif;
-  font-weight: 700;
-  font-size: 1.5rem;
-  margin-bottom: 1rem;
-  letter-spacing: -0.5px;
-}
-.contact-info p {
-  color: var(--text2);
-  line-height: 1.8;
-  margin-bottom: 2rem;
-}
-.contact-links {
-  display: flex;
-  flex-direction: column;
-  gap: 1rem;
-}
-.contact-link-item {
-  display: flex;
-  align-items: center;
-  gap: 1rem;
-  padding: 1rem 1.25rem;
-  border-radius: 14px;
-  background: var(--surface);
-  border: 1px solid var(--border);
-  text-decoration: none;
-  transition: all 0.3s;
-}
-.contact-link-item:hover {
-  border-color: var(--accent);
-  background: rgba(124,92,252,0.06);
-  transform: translateX(4px);
-}
-.contact-icon {
-  width: 40px; height: 40px;
-  border-radius: 10px;
-  display: flex;
-  align-items: center;
-  justify-content: center;
-  font-size: 1.1rem;
-  flex-shrink: 0;
-}
-.contact-icon.purple { background: rgba(124,92,252,0.15); color: var(--accent3); }
-.contact-icon.blue { background: rgba(79,142,255,0.15); color: var(--accent2); }
-.contact-icon.green { background: rgba(34,197,94,0.1); color: #4ade80; }
-.contact-link-text { font-size: 0.85rem; color: var(--text); font-weight: 500; }
-.contact-link-sub { font-size: 0.75rem; color: var(--text3); }
-.contact-form {
-  display: flex;
-  flex-direction: column;
-  gap: 1.25rem;
-}
-.form-row {
-  display: grid;
-  grid-template-columns: 1fr 1fr;
-  gap: 1rem;
-}
-.form-group {
-  display: flex;
-  flex-direction: column;
-  gap: 0.5rem;
-}
-.form-group label {
-  font-size: 0.8rem;
-  font-weight: 500;
-  color: var(--text2);
-  letter-spacing: 0.3px;
-}
-.form-group input,
-.form-group textarea,
-.form-group select {
-  padding: 0.75rem 1rem;
-  border-radius: 12px;
-  background: var(--bg3);
-  border: 1px solid var(--border);
-  color: var(--text);
-  font-family: 'DM Sans', sans-serif;
-  font-size: 0.9rem;
-  transition: all 0.2s;
-  outline: none;
-  resize: none;
-}
-.form-group input:focus,
-.form-group textarea:focus {
-  border-color: var(--accent);
-  box-shadow: 0 0 0 3px var(--glow);
-}
-.form-group textarea { min-height: 130px; }
-.form-submit {
-  display: flex;
-  align-items: center;
-  gap: 0.5rem;
-  padding: 0.85rem 2.5rem;
-  border-radius: 999px;
-  background: var(--grad);
-  color: #fff;
-  font-family: 'DM Sans', sans-serif;
-  font-size: 0.9rem;
-  font-weight: 600;
-  border: none;
-  cursor: pointer;
-  box-shadow: 0 0 30px var(--glow);
-  transition: all 0.3s;
-  align-self: flex-start;
-}
-.form-submit:hover {
-  box-shadow: 0 0 50px var(--glow);
-  transform: translateY(-2px);
-}
-.form-note {
-  font-size: 0.78rem;
-  color: var(--text3);
-}
-
-/* ---- FOOTER ---- */
-footer {
-  background: var(--bg3);
-  border-top: 1px solid var(--border);
-  padding: 3rem 2rem;
-  text-align: center;
-  position: relative;
-  z-index: 1;
-}
-.footer-logo {
-  font-family: 'Syne', sans-serif;
-  font-weight: 800;
-  font-size: 1.5rem;
-  background: var(--grad2);
-  -webkit-background-clip: text;
-  -webkit-text-fill-color: transparent;
-  margin-bottom: 1rem;
-}
-.footer-links {
-  display: flex;
-  gap: 2rem;
-  justify-content: center;
-  flex-wrap: wrap;
-  list-style: none;
-  margin-bottom: 2rem;
-}
-.footer-links a {
-  font-size: 0.82rem;
-  color: var(--text3);
-  text-decoration: none;
-  transition: color 0.2s;
-}
-.footer-links a:hover { color: var(--accent3); }
-.footer-socials {
-  display: flex;
-  gap: 0.75rem;
-  justify-content: center;
-  margin-bottom: 2rem;
-}
-.footer-copy { font-size: 0.78rem; color: var(--text3); }
-.footer-copy span {
-  background: var(--grad);
-  -webkit-background-clip: text;
-  -webkit-text-fill-color: transparent;
-}
-
-/* ---- SCROLL REVEAL ---- */
-.reveal {
-  opacity: 0;
-  transform: translateY(30px);
-  transition: all 0.7s ease;
-}
-.reveal.visible {
-  opacity: 1;
-  transform: translateY(0);
-}
-.reveal-delay-1 { transition-delay: 0.1s; }
-.reveal-delay-2 { transition-delay: 0.2s; }
-.reveal-delay-3 { transition-delay: 0.3s; }
-.reveal-delay-4 { transition-delay: 0.4s; }
-
-/* ---- ANIMATIONS ---- */
-@keyframes fadeInUp {
-  from { opacity: 0; transform: translateY(20px); }
-  to { opacity: 1; transform: translateY(0); }
-}
-@keyframes fadeIn {
-  from { opacity: 0; }
-  to { opacity: 1; }
-}
-
-/* ---- RESPONSIVE ---- */
-@media (max-width: 900px) {
-  nav { padding: 1rem 1.5rem; }
-  nav.scrolled { padding: 0.75rem 1.5rem; }
-  .nav-links { display: none; }
-  .nav-links.open {
-    display: flex;
-    flex-direction: column;
-    position: fixed;
-    top: 60px;
-    left: 0;
-    right: 0;
-    background: rgba(5,5,8,0.98);
-    backdrop-filter: blur(20px);
-    padding: 2rem;
-    border-bottom: 1px solid var(--border);
-    gap: 1.5rem;
-    z-index: 99;
-  }
-  .hamburger { display: flex; }
-  .about-grid { grid-template-columns: 1fr; gap: 2.5rem; }
-  .contact-grid { grid-template-columns: 1fr; gap: 2.5rem; }
-  .form-row { grid-template-columns: 1fr; }
-  .hero-stats { gap: 2rem; }
-}
-@media (max-width: 600px) {
-  .section-inner { padding: 4rem 1.25rem; }
-  .projects-grid { grid-template-columns: 1fr; }
-  .services-grid { grid-template-columns: 1fr; }
-  .timeline { padding-left: 1.5rem; }
-}
-
-/* ---- LOADING ---- */
-#loader {
-  position: fixed;
-  inset: 0;
-  background: var(--bg);
-  z-index: 9999;
-  display: flex;
-  align-items: center;
-  justify-content: center;
-  flex-direction: column;
-  gap: 1.5rem;
-  transition: opacity 0.6s, visibility 0.6s;
-}
-#loader.hidden { opacity: 0; visibility: hidden; }
-.loader-logo {
-  font-family: 'Syne', sans-serif;
-  font-weight: 800;
-  font-size: 2rem;
-  background: var(--grad2);
-  -webkit-background-clip: text;
-  -webkit-text-fill-color: transparent;
-  animation: pulse 1s ease infinite;
-}
-.loader-bar {
-  width: 200px;
-  height: 2px;
-  border-radius: 999px;
-  background: var(--border);
-  overflow: hidden;
-}
-.loader-fill {
-  height: 100%;
-  background: var(--grad);
-  border-radius: 999px;
-  animation: load 1.8s cubic-bezier(0.4, 0, 0.2, 1) forwards;
-}
-@keyframes load {
-  from { width: 0%; }
-  to { width: 100%; }
-}
-
-/* ---- BACK TO TOP ---- */
-#back-top {
-  position: fixed;
-  bottom: 2rem;
-  right: 2rem;
-  width: 44px;
-  height: 44px;
-  border-radius: 50%;
-  background: var(--grad);
-  border: none;
-  cursor: pointer;
-  display: flex;
-  align-items: center;
-  justify-content: center;
-  font-size: 1rem;
-  color: #fff;
-  box-shadow: 0 4px 20px var(--glow);
-  transition: all 0.3s;
-  opacity: 0;
-  visibility: hidden;
-  z-index: 50;
-}
-#back-top.visible { opacity: 1; visibility: visible; }
-#back-top:hover {
-  transform: translateY(-3px);
-  box-shadow: 0 8px 30px var(--glow);
-}
-
-.project-image{
-  height:220px;
-  overflow:hidden;
-  position:relative;
-}
-
-.project-image img{
-  width:100%;
-  height:100%;
-  object-fit:cover;
-  display:block;
-  transition:0.4s ease;
-}
-
-.project-card:hover .project-image img{
-  transform:scale(1.05);
-}
-
-.cv-btn{
-  display:flex;
-  align-items:center;
-  gap:8px;
-  text-decoration:none;
-  transition:0.3s ease;
-}
-
-.cv-btn:hover{
-  transform:translateY(-3px);
-  box-shadow:0 10px 25px rgba(255,255,255,0.12);
-}
-</style>
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "Person",
+      "@id": "https://portfolio-website-five-sage-22.vercel.app/#person",
+      "name": "Pratik Walunj",
+      "jobTitle": "Full-Stack MERN Developer",
+      "url": "https://portfolio-website-five-sage-22.vercel.app/",
+      "image": "https://portfolio-website-five-sage-22.vercel.app/images/pratik-walunj-720.webp",
+      "email": "mailto:pratikwalunj487@gmail.com",
+      "telephone": "+91-8010214002",
+      "address": { "@type": "PostalAddress", "addressLocality": "Pune", "addressRegion": "Maharashtra", "addressCountry": "IN" },
+      "alumniOf": { "@type": "CollegeOrUniversity", "name": "Bharati Vidyapeeth YM College, Pune" },
+      "knowsAbout": ["React.js", "Next.js", "Node.js", "Express.js", "MongoDB", "PostgreSQL", "MySQL", "REST APIs", "JWT Authentication", "Tailwind CSS", "SEO", "Web Performance"],
+      "sameAs": ["https://github.com/pratik-walunj", "https://www.linkedin.com/in/pratik-walunj-1b3127306/"]
+    },
+    {
+      "@type": "WebSite",
+      "@id": "https://portfolio-website-five-sage-22.vercel.app/#website",
+      "url": "https://portfolio-website-five-sage-22.vercel.app/",
+      "name": "Pratik Walunj — Portfolio",
+      "publisher": { "@id": "https://portfolio-website-five-sage-22.vercel.app/#person" }
+    }
+  ]
+}
+</script>
 </head>
 <body>
+<svg xmlns="http://www.w3.org/2000/svg" style="display:none" aria-hidden="true">
+<symbol id="si-bootstrap" viewBox="0 0 24 24"><path fill="currentColor" d="M11.77 11.24H9.956V8.202h2.152c1.17 0 1.834.522 1.834 1.466 0 1.008-.773 1.572-2.174 1.572zm.324 1.206H9.957v3.348h2.231c1.459 0 2.232-.585 2.232-1.685s-.795-1.663-2.326-1.663zM24 11.39v1.218c-1.128.108-1.817.944-2.226 2.268-.407 1.319-.463 2.937-.42 4.186.045 1.3-.968 2.5-2.337 2.5H4.985c-1.37 0-2.383-1.2-2.337-2.5.043-1.249-.013-2.867-.42-4.186-.41-1.324-1.1-2.16-2.228-2.268V11.39c1.128-.108 1.819-.944 2.227-2.268.408-1.319.464-2.937.42-4.186-.045-1.3.968-2.5 2.338-2.5h14.032c1.37 0 2.382 1.2 2.337 2.5-.043 1.249.013 2.867.42 4.186.409 1.324 1.098 2.16 2.226 2.268zm-7.927 2.817c0-1.354-.953-2.333-2.368-2.488v-.057c1.04-.169 1.856-1.135 1.856-2.213 0-1.537-1.213-2.538-3.062-2.538h-4.16v10.172h4.181c2.218 0 3.553-1.086 3.553-2.876z"/></symbol>
+<symbol id="si-css" viewBox="0 0 24 24"><path fill="currentColor" d="M0 0v20.16A3.84 3.84 0 0 0 3.84 24h16.32A3.84 3.84 0 0 0 24 20.16V3.84A3.84 3.84 0 0 0 20.16 0Zm14.256 13.08c1.56 0 2.28 1.08 2.304 2.64h-1.608c.024-.288-.048-.6-.144-.84-.096-.192-.288-.264-.552-.264-.456 0-.696.264-.696.84-.024.576.288.888.768 1.08.72.288 1.608.744 1.92 1.296q.432.648.432 1.656c0 1.608-.912 2.592-2.496 2.592-1.656 0-2.4-1.032-2.424-2.688h1.68c0 .792.264 1.176.792 1.176.264 0 .456-.072.552-.24.192-.312.24-1.176-.048-1.512-.312-.408-.912-.6-1.32-.816q-.828-.396-1.224-.936c-.24-.36-.36-.888-.36-1.536 0-1.44.936-2.472 2.424-2.448m5.4 0c1.584 0 2.304 1.08 2.328 2.64h-1.608c0-.288-.048-.6-.168-.84-.096-.192-.264-.264-.528-.264-.48 0-.72.264-.72.84s.288.888.792 1.08c.696.288 1.608.744 1.92 1.296.264.432.408.984.408 1.656.024 1.608-.888 2.592-2.472 2.592-1.68 0-2.424-1.056-2.448-2.688h1.68c0 .744.264 1.176.792 1.176.264 0 .456-.072.552-.24.216-.312.264-1.176-.048-1.512-.288-.408-.888-.6-1.32-.816-.552-.264-.96-.576-1.2-.936s-.36-.888-.36-1.536c-.024-1.44.912-2.472 2.4-2.448m-11.031.018c.711-.006 1.419.198 1.839.63.432.432.672 1.128.648 1.992H9.336c.024-.456-.096-.792-.432-.96-.312-.144-.768-.048-.888.24-.12.264-.192.576-.168.864v3.504c0 .744.264 1.128.768 1.128a.65.65 0 0 0 .552-.264c.168-.24.192-.552.168-.84h1.776c.096 1.632-.984 2.712-2.568 2.688-1.536 0-2.496-.864-2.472-2.472v-4.032c0-.816.24-1.44.696-1.848.432-.408 1.146-.624 1.857-.63"/></symbol>
+<symbol id="si-express" viewBox="0 0 24 24"><path fill="currentColor" d="M12.262 16.666h1.146l6.975-9.325H19.22zm9.778 1.441v.004l-4.334-5.706-.557.74 4.873 6.682H.945V4.173h9.505l5.026 6.7.574-.772-4.374-5.928h.003l-.719-.945H0v17.544h24zM10.917 8.705a3.8 3.8 0 0 0-1.292-1.183q-.796-.45-1.916-.45c-.746 0-1.37.14-1.906.424a3.76 3.76 0 0 0-1.31 1.12 4.9 4.9 0 0 0-.75 1.581 7.17 7.17 0 0 0 0 3.696c.148.567.402 1.101.75 1.573a3.5 3.5 0 0 0 1.31 1.066q.803.39 1.906.389 1.77 0 2.739-.868.966-.867 1.328-2.457h-1.139q-.271 1.084-.977 1.734-.704.651-1.952.65-.812 0-1.392-.342a3.1 3.1 0 0 1-.957-.869 3.5 3.5 0 0 1-.551-1.182 5 5 0 0 1-.17-1.133 9 9 0 0 0-.015-.286 4.5 4.5 0 0 1 .015-.829c.047-.418.147-.83.296-1.223A3.7 3.7 0 0 1 5.54 9.05a2.9 2.9 0 0 1 .922-.742q.541-.28 1.246-.28c.47 0 .869.093 1.23.28q.541.281.922.742.379.461.587 1.057t.225 1.246H5.625l.004.957h6.182a7.3 7.3 0 0 0-.18-1.924 4.9 4.9 0 0 0-.715-1.68z"/></symbol>
+<symbol id="si-flask" viewBox="0 0 24 24"><path fill="currentColor" d="M10.773 2.878c-.013 1.434.322 4.624.445 5.734l-8.558 3.83c-.56-.959-.98-2.304-1.237-3.38l-.06.027c-.205.09-.406.053-.494-.088l-.011-.018-.82-1.506c-.058-.105-.05-.252.024-.392a.78.78 0 0 1 .358-.331l9.824-4.207c.146-.064.299-.063.4.004.106.062.127.128.13.327Zm.68 7c.523 1.97.675 2.412.832 2.818l-7.263 3.7a19.35 19.35 0 0 1-1.81-2.83l8.24-3.689Zm12.432 8.786h.003c.283.402-.047.657-.153.698l-.947.37c.037.125.035.319-.217.414l-.736.287c-.229.09-.398-.059-.42-.2l-.025-.125c-4.427 1.784-7.94 1.685-10.696.647-1.981-.745-3.576-1.983-4.846-3.379l6.948-3.54c.721 1.431 1.586 2.454 2.509 3.178 2.086 1.638 4.415 1.712 5.793 1.563l-.047-.233c-.015-.077.007-.135.086-.165l.734-.288a.302.302 0 0 1 .342.086l.748-.288a.306.306 0 0 1 .341.086l.583.89Z"/></symbol>
+<symbol id="si-git" viewBox="0 0 24 24"><path fill="currentColor" d="M13.09 23.549a1.54 1.54 0 0 1-2.18 0L.451 13.089a1.54 1.54 0 0 1 0-2.179l7.191-7.19 2.733 2.733a1.85 1.85 0 0 0 .964 2.326v6.66a1.849 1.849 0 1 0 1.54 0V8.957l2.508 2.508a1.85 1.85 0 1 0 1.09-1.09l-2.634-2.634a1.85 1.85 0 0 0-2.378-2.377L8.73 2.63 10.91.451a1.54 1.54 0 0 1 2.179 0l10.459 10.46a1.54 1.54 0 0 1 0 2.179z"/></symbol>
+<symbol id="si-github" viewBox="0 0 24 24"><path fill="currentColor" d="M12 .297c-6.63 0-12 5.373-12 12 0 5.303 3.438 9.8 8.205 11.385.6.113.82-.258.82-.577 0-.285-.01-1.04-.015-2.04-3.338.724-4.042-1.61-4.042-1.61C4.422 18.07 3.633 17.7 3.633 17.7c-1.087-.744.084-.729.084-.729 1.205.084 1.838 1.236 1.838 1.236 1.07 1.835 2.809 1.305 3.495.998.108-.776.417-1.305.76-1.605-2.665-.3-5.466-1.332-5.466-5.93 0-1.31.465-2.38 1.235-3.22-.135-.303-.54-1.523.105-3.176 0 0 1.005-.322 3.3 1.23.96-.267 1.98-.399 3-.405 1.02.006 2.04.138 3 .405 2.28-1.552 3.285-1.23 3.285-1.23.645 1.653.24 2.873.12 3.176.765.84 1.23 1.91 1.23 3.22 0 4.61-2.805 5.625-5.475 5.92.42.36.81 1.096.81 2.22 0 1.606-.015 2.896-.015 3.286 0 .315.21.69.825.57C20.565 22.092 24 17.592 24 12.297c0-6.627-5.373-12-12-12"/></symbol>
+<symbol id="si-html5" viewBox="0 0 24 24"><path fill="currentColor" d="M1.5 0h21l-1.91 21.563L11.977 24l-8.564-2.438L1.5 0zm7.031 9.75l-.232-2.718 10.059.003.23-2.622L5.412 4.41l.698 8.01h9.126l-.326 3.426-2.91.804-2.955-.81-.188-2.11H6.248l.33 4.171L12 19.351l5.379-1.443.744-8.157H8.531z"/></symbol>
+<symbol id="si-javascript" viewBox="0 0 24 24"><path fill="currentColor" d="M0 0h24v24H0V0zm22.034 18.276c-.175-1.095-.888-2.015-3.003-2.873-.736-.345-1.554-.585-1.797-1.14-.091-.33-.105-.51-.046-.705.15-.646.915-.84 1.515-.66.39.12.75.42.976.9 1.034-.676 1.034-.676 1.755-1.125-.27-.42-.404-.601-.586-.78-.63-.705-1.469-1.065-2.834-1.034l-.705.089c-.676.165-1.32.525-1.71 1.005-1.14 1.291-.811 3.541.569 4.471 1.365 1.02 3.361 1.244 3.616 2.205.24 1.17-.87 1.545-1.966 1.41-.811-.18-1.26-.586-1.755-1.336l-1.83 1.051c.21.48.45.689.81 1.109 1.74 1.756 6.09 1.666 6.871-1.004.029-.09.24-.705.074-1.65l.046.067zm-8.983-7.245h-2.248c0 1.938-.009 3.864-.009 5.805 0 1.232.063 2.363-.138 2.711-.33.689-1.18.601-1.566.48-.396-.196-.597-.466-.83-.855-.063-.105-.11-.196-.127-.196l-1.825 1.125c.305.63.75 1.172 1.324 1.517.855.51 2.004.675 3.207.405.783-.226 1.458-.691 1.811-1.411.51-.93.402-2.07.397-3.346.012-2.054 0-4.109 0-6.179l.004-.056z"/></symbol>
+<symbol id="si-jsonwebtokens" viewBox="0 0 24 24"><path fill="currentColor" d="M10.2 0v6.456L12 8.928l1.8-2.472V0zm3.6 6.456v3.072l2.904-.96L20.52 3.36l-2.928-2.136zm2.904 2.112l-1.8 2.496 2.928.936 6.144-1.992-1.128-3.432zM17.832 12l-2.928.936 1.8 2.496 6.144 1.992 1.128-3.432zm-1.128 3.432l-2.904-.96v3.072l3.792 5.232 2.928-2.136zM13.8 17.544L12 15.072l-1.8 2.472V24h3.6zm-3.6 0v-3.072l-2.904.96L3.48 20.64l2.928 2.136zm-2.904-2.112l1.8-2.496L6.168 12 .024 13.992l1.128 3.432zM6.168 12l2.928-.936-1.8-2.496-6.144-1.992-1.128 3.432zm1.128-3.432l2.904.96V6.456L6.408 1.224 3.48 3.36Z"/></symbol>
+<symbol id="si-mongodb" viewBox="0 0 24 24"><path fill="currentColor" d="M17.193 9.555c-1.264-5.58-4.252-7.414-4.573-8.115-.28-.394-.53-.954-.735-1.44-.036.495-.055.685-.523 1.184-.723.566-4.438 3.682-4.74 10.02-.282 5.912 4.27 9.435 4.888 9.884l.07.05A73.49 73.49 0 0111.91 24h.481c.114-1.032.284-2.056.51-3.07.417-.296.604-.463.85-.693a11.342 11.342 0 003.639-8.464c.01-.814-.103-1.662-.197-2.218zm-5.336 8.195s0-8.291.275-8.29c.213 0 .49 10.695.49 10.695-.381-.045-.765-1.76-.765-2.405z"/></symbol>
+<symbol id="si-mysql" viewBox="0 0 24 24"><path fill="currentColor" d="M16.405 5.501c-.115 0-.193.014-.274.033v.013h.014c.054.104.146.18.214.273.054.107.1.214.154.32l.014-.015c.094-.066.14-.172.14-.333-.04-.047-.046-.094-.08-.14-.04-.067-.126-.1-.18-.153zM5.77 18.695h-.927a50.854 50.854 0 00-.27-4.41h-.008l-1.41 4.41H2.45l-1.4-4.41h-.01a72.892 72.892 0 00-.195 4.41H0c.055-1.966.192-3.81.41-5.53h1.15l1.335 4.064h.008l1.347-4.064h1.095c.242 2.015.384 3.86.428 5.53zm4.017-4.08c-.378 2.045-.876 3.533-1.492 4.46-.482.716-1.01 1.073-1.583 1.073-.153 0-.34-.046-.566-.138v-.494c.11.017.24.026.386.026.268 0 .483-.075.647-.222.197-.18.295-.382.295-.605 0-.155-.077-.47-.23-.944L6.23 14.615h.91l.727 2.36c.164.536.233.91.205 1.123.4-1.064.678-2.227.835-3.483zm12.325 4.08h-2.63v-5.53h.885v4.85h1.745zm-3.32.135l-1.016-.5c.09-.076.177-.158.255-.25.433-.506.648-1.258.648-2.253 0-1.83-.718-2.746-2.155-2.746-.704 0-1.254.232-1.65.697-.43.508-.646 1.256-.646 2.245 0 .972.19 1.686.574 2.14.35.41.877.615 1.583.615.264 0 .506-.033.725-.098l1.325.772.36-.622zM15.5 17.588c-.225-.36-.337-.94-.337-1.736 0-1.393.424-2.09 1.27-2.09.443 0 .77.167.977.5.224.362.336.936.336 1.723 0 1.404-.424 2.108-1.27 2.108-.445 0-.77-.167-.978-.5zm-1.658-.425c0 .47-.172.856-.516 1.156-.344.3-.803.45-1.384.45-.543 0-1.064-.172-1.573-.515l.237-.476c.438.22.833.328 1.19.328.332 0 .593-.073.783-.22a.754.754 0 00.3-.615c0-.33-.23-.61-.648-.845-.388-.213-1.163-.657-1.163-.657-.422-.307-.632-.636-.632-1.177 0-.45.157-.81.47-1.085.315-.278.72-.415 1.22-.415.512 0 .98.136 1.4.41l-.213.476a2.726 2.726 0 00-1.064-.23c-.283 0-.502.068-.654.206a.685.685 0 00-.248.524c0 .328.234.61.666.85.393.215 1.187.67 1.187.67.433.305.648.63.648 1.168zm9.382-5.852c-.535-.014-.95.04-1.297.188-.1.04-.26.04-.274.167.055.053.063.14.11.214.08.134.218.313.346.407.14.11.28.216.427.31.26.16.555.255.81.416.145.094.293.213.44.313.073.05.12.14.214.172v-.02c-.046-.06-.06-.147-.105-.214-.067-.067-.134-.127-.2-.193a3.223 3.223 0 00-.695-.675c-.214-.146-.682-.35-.77-.595l-.013-.014c.146-.013.32-.066.46-.106.227-.06.435-.047.67-.106.106-.027.213-.06.32-.094v-.06c-.12-.12-.21-.283-.334-.395a8.867 8.867 0 00-1.104-.823c-.21-.134-.476-.22-.697-.334-.08-.04-.214-.06-.26-.127-.12-.146-.19-.34-.275-.514a17.69 17.69 0 01-.547-1.163c-.12-.262-.193-.523-.34-.763-.69-1.137-1.437-1.826-2.586-2.5-.247-.14-.543-.2-.856-.274-.167-.008-.334-.02-.5-.027-.11-.047-.216-.174-.31-.235-.38-.24-1.364-.76-1.644-.072-.18.434.267.862.422 1.082.115.153.26.328.34.5.047.116.06.235.107.356.106.294.207.622.347.897.073.14.153.287.247.413.054.073.146.107.167.227-.094.136-.1.334-.154.5-.24.757-.146 1.693.194 2.25.107.166.362.534.703.393.3-.12.234-.5.32-.835.02-.08.007-.133.048-.187v.015c.094.188.188.367.274.555.206.328.566.668.867.895.16.12.287.328.487.402v-.02h-.015c-.043-.058-.1-.086-.154-.133a3.445 3.445 0 01-.35-.4 8.76 8.76 0 01-.747-1.218c-.11-.21-.202-.436-.29-.643-.04-.08-.04-.2-.107-.24-.1.146-.247.273-.32.453-.127.288-.14.642-.188 1.01-.027.007-.014 0-.027.014-.214-.052-.287-.274-.367-.46-.2-.475-.233-1.238-.06-1.785.047-.14.247-.582.167-.716-.042-.127-.174-.2-.247-.303a2.478 2.478 0 01-.24-.427c-.16-.374-.24-.788-.414-1.162-.08-.173-.22-.354-.334-.513-.127-.18-.267-.307-.368-.52-.033-.073-.08-.194-.027-.274.014-.054.042-.075.094-.09.088-.072.335.022.422.062.247.1.455.194.662.334.094.066.195.193.315.226h.14c.214.047.455.014.655.073.355.114.675.28.962.46a5.953 5.953 0 012.085 2.286c.08.154.115.295.188.455.14.33.313.663.455.982.14.315.275.636.476.897.1.14.502.213.682.286.133.06.34.115.46.188.23.14.454.3.67.454.11.076.443.243.463.378z"/></symbol>
+<symbol id="si-nextdotjs" viewBox="0 0 24 24"><path fill="currentColor" d="M18.665 21.978C16.758 23.255 14.465 24 12 24 5.377 24 0 18.623 0 12S5.377 0 12 0s12 5.377 12 12c0 3.583-1.574 6.801-4.067 9.001L9.219 7.2H7.2v9.596h1.615V9.251l9.85 12.727Zm-3.332-8.533 1.6 2.061V7.2h-1.6v6.245Z"/></symbol>
+<symbol id="si-nodedotjs" viewBox="0 0 24 24"><path fill="currentColor" d="M11.998,24c-0.321,0-0.641-0.084-0.922-0.247l-2.936-1.737c-0.438-0.245-0.224-0.332-0.08-0.383 c0.585-0.203,0.703-0.25,1.328-0.604c0.065-0.037,0.151-0.023,0.218,0.017l2.256,1.339c0.082,0.045,0.197,0.045,0.272,0l8.795-5.076 c0.082-0.047,0.134-0.141,0.134-0.238V6.921c0-0.099-0.053-0.192-0.137-0.242l-8.791-5.072c-0.081-0.047-0.189-0.047-0.271,0 L3.075,6.68C2.99,6.729,2.936,6.825,2.936,6.921v10.15c0,0.097,0.054,0.189,0.139,0.235l2.409,1.392 c1.307,0.654,2.108-0.116,2.108-0.89V7.787c0-0.142,0.114-0.253,0.256-0.253h1.115c0.139,0,0.255,0.112,0.255,0.253v10.021 c0,1.745-0.95,2.745-2.604,2.745c-0.508,0-0.909,0-2.026-0.551L2.28,18.675c-0.57-0.329-0.922-0.945-0.922-1.604V6.921 c0-0.659,0.353-1.275,0.922-1.603l8.795-5.082c0.557-0.315,1.296-0.315,1.848,0l8.794,5.082c0.57,0.329,0.924,0.944,0.924,1.603 v10.15c0,0.659-0.354,1.273-0.924,1.604l-8.794,5.078C12.643,23.916,12.324,24,11.998,24z M19.099,13.993 c0-1.9-1.284-2.406-3.987-2.763c-2.731-0.361-3.009-0.548-3.009-1.187c0-0.528,0.235-1.233,2.258-1.233 c1.807,0,2.473,0.389,2.747,1.607c0.024,0.115,0.129,0.199,0.247,0.199h1.141c0.071,0,0.138-0.031,0.186-0.081 c0.048-0.054,0.074-0.123,0.067-0.196c-0.177-2.098-1.571-3.076-4.388-3.076c-2.508,0-4.004,1.058-4.004,2.833 c0,1.925,1.488,2.457,3.895,2.695c2.88,0.282,3.103,0.703,3.103,1.269c0,0.983-0.789,1.402-2.642,1.402 c-2.327,0-2.839-0.584-3.011-1.742c-0.02-0.124-0.126-0.215-0.253-0.215h-1.137c-0.141,0-0.254,0.112-0.254,0.253 c0,1.482,0.806,3.248,4.655,3.248C17.501,17.007,19.099,15.91,19.099,13.993z"/></symbol>
+<symbol id="si-php" viewBox="0 0 24 24"><path fill="currentColor" d="M7.01 10.207h-.944l-.515 2.648h.838c.556 0 .97-.105 1.242-.314.272-.21.455-.559.55-1.049.092-.47.05-.802-.124-.995-.175-.193-.523-.29-1.047-.29zM12 5.688C5.373 5.688 0 8.514 0 12s5.373 6.313 12 6.313S24 15.486 24 12c0-3.486-5.373-6.312-12-6.312zm-3.26 7.451c-.261.25-.575.438-.917.551-.336.108-.765.164-1.285.164H5.357l-.327 1.681H3.652l1.23-6.326h2.65c.797 0 1.378.209 1.744.628.366.418.476 1.002.33 1.752a2.836 2.836 0 0 1-.305.847c-.143.255-.33.49-.561.703zm4.024.715l.543-2.799c.063-.318.039-.536-.068-.651-.107-.116-.336-.174-.687-.174H11.46l-.704 3.625H9.388l1.23-6.327h1.367l-.327 1.682h1.218c.767 0 1.295.134 1.586.401s.378.7.263 1.299l-.572 2.944h-1.389zm7.597-2.265a2.782 2.782 0 0 1-.305.847c-.143.255-.33.49-.561.703a2.44 2.44 0 0 1-.917.551c-.336.108-.765.164-1.286.164h-1.18l-.327 1.682h-1.378l1.23-6.326h2.649c.797 0 1.378.209 1.744.628.366.417.477 1.001.331 1.751zM17.766 10.207h-.943l-.516 2.648h.838c.557 0 .971-.105 1.242-.314.272-.21.455-.559.551-1.049.092-.47.049-.802-.125-.995s-.524-.29-1.047-.29z"/></symbol>
+<symbol id="si-postgresql" viewBox="0 0 24 24"><path fill="currentColor" d="M23.5594 14.7228a.5269.5269 0 0 0-.0563-.1191c-.139-.2632-.4768-.3418-1.0074-.2321-1.6533.3411-2.2935.1312-2.5256-.0191 1.342-2.0482 2.445-4.522 3.0411-6.8297.2714-1.0507.7982-3.5237.1222-4.7316a1.5641 1.5641 0 0 0-.1509-.235C21.6931.9086 19.8007.0248 17.5099.0005c-1.4947-.0158-2.7705.3461-3.1161.4794a9.449 9.449 0 0 0-.5159-.0816 8.044 8.044 0 0 0-1.3114-.1278c-1.1822-.0184-2.2038.2642-3.0498.8406-.8573-.3211-4.7888-1.645-7.2219.0788C.9359 2.1526.3086 3.8733.4302 6.3043c.0409.818.5069 3.334 1.2423 5.7436.4598 1.5065.9387 2.7019 1.4334 3.582.553.9942 1.1259 1.5933 1.7143 1.7895.4474.1491 1.1327.1441 1.8581-.7279.8012-.9635 1.5903-1.8258 1.9446-2.2069.4351.2355.9064.3625 1.39.3772a.0569.0569 0 0 0 .0004.0041 11.0312 11.0312 0 0 0-.2472.3054c-.3389.4302-.4094.5197-1.5002.7443-.3102.064-1.1344.2339-1.1464.8115-.0025.1224.0329.2309.0919.3268.2269.4231.9216.6097 1.015.6331 1.3345.3335 2.5044.092 3.3714-.6787-.017 2.231.0775 4.4174.3454 5.0874.2212.5529.7618 1.9045 2.4692 1.9043.2505 0 .5263-.0291.8296-.0941 1.7819-.3821 2.5557-1.1696 2.855-2.9059.1503-.8707.4016-2.8753.5388-4.1012.0169-.0703.0357-.1207.057-.1362.0007-.0005.0697-.0471.4272.0307a.3673.3673 0 0 0 .0443.0068l.2539.0223.0149.001c.8468.0384 1.9114-.1426 2.5312-.4308.6438-.2988 1.8057-1.0323 1.5951-1.6698zM2.371 11.8765c-.7435-2.4358-1.1779-4.8851-1.2123-5.5719-.1086-2.1714.4171-3.6829 1.5623-4.4927 1.8367-1.2986 4.8398-.5408 6.108-.13-.0032.0032-.0066.0061-.0098.0094-2.0238 2.044-1.9758 5.536-1.9708 5.7495-.0002.0823.0066.1989.0162.3593.0348.5873.0996 1.6804-.0735 2.9184-.1609 1.1504.1937 2.2764.9728 3.0892.0806.0841.1648.1631.2518.2374-.3468.3714-1.1004 1.1926-1.9025 2.1576-.5677.6825-.9597.5517-1.0886.5087-.3919-.1307-.813-.5871-1.2381-1.3223-.4796-.839-.9635-2.0317-1.4155-3.5126zm6.0072 5.0871c-.1711-.0428-.3271-.1132-.4322-.1772.0889-.0394.2374-.0902.4833-.1409 1.2833-.2641 1.4815-.4506 1.9143-1.0002.0992-.126.2116-.2687.3673-.4426a.3549.3549 0 0 0 .0737-.1298c.1708-.1513.2724-.1099.4369-.0417.156.0646.3078.26.3695.4752.0291.1016.0619.2945-.0452.4444-.9043 1.2658-2.2216 1.2494-3.1676 1.0128zm2.094-3.988-.0525.141c-.133.3566-.2567.6881-.3334 1.003-.6674-.0021-1.3168-.2872-1.8105-.8024-.6279-.6551-.9131-1.5664-.7825-2.5004.1828-1.3079.1153-2.4468.079-3.0586-.005-.0857-.0095-.1607-.0122-.2199.2957-.2621 1.6659-.9962 2.6429-.7724.4459.1022.7176.4057.8305.928.5846 2.7038.0774 3.8307-.3302 4.7363-.084.1866-.1633.3629-.2311.5454zm7.3637 4.5725c-.0169.1768-.0358.376-.0618.5959l-.146.4383a.3547.3547 0 0 0-.0182.1077c-.0059.4747-.054.6489-.115.8693-.0634.2292-.1353.4891-.1794 1.0575-.11 1.4143-.8782 2.2267-2.4172 2.5565-1.5155.3251-1.7843-.4968-2.0212-1.2217a6.5824 6.5824 0 0 0-.0769-.2266c-.2154-.5858-.1911-1.4119-.1574-2.5551.0165-.5612-.0249-1.9013-.3302-2.6462.0044-.2932.0106-.5909.019-.8918a.3529.3529 0 0 0-.0153-.1126 1.4927 1.4927 0 0 0-.0439-.208c-.1226-.4283-.4213-.7866-.7797-.9351-.1424-.059-.4038-.1672-.7178-.0869.067-.276.1831-.5875.309-.9249l.0529-.142c.0595-.16.134-.3257.213-.5012.4265-.9476 1.0106-2.2453.3766-5.1772-.2374-1.0981-1.0304-1.6343-2.2324-1.5098-.7207.0746-1.3799.3654-1.7088.5321a5.6716 5.6716 0 0 0-.1958.1041c.0918-1.1064.4386-3.1741 1.7357-4.4823a4.0306 4.0306 0 0 1 .3033-.276.3532.3532 0 0 0 .1447-.0644c.7524-.5706 1.6945-.8506 2.802-.8325.4091.0067.8017.0339 1.1742.081 1.939.3544 3.2439 1.4468 4.0359 2.3827.8143.9623 1.2552 1.9315 1.4312 2.4543-1.3232-.1346-2.2234.1268-2.6797.779-.9926 1.4189.543 4.1729 1.2811 5.4964.1353.2426.2522.4522.2889.5413.2403.5825.5515.9713.7787 1.2552.0696.087.1372.1714.1885.245-.4008.1155-1.1208.3825-1.0552 1.717-.0123.1563-.0423.4469-.0834.8148-.0461.2077-.0702.4603-.0994.7662zm.8905-1.6211c-.0405-.8316.2691-.9185.5967-1.0105a2.8566 2.8566 0 0 0 .135-.0406 1.202 1.202 0 0 0 .1342.103c.5703.3765 1.5823.4213 3.0068.1344-.2016.1769-.5189.3994-.9533.6011-.4098.1903-1.0957.333-1.7473.3636-.7197.0336-1.0859-.0807-1.1721-.151zm.5695-9.2712c-.0059.3508-.0542.6692-.1054 1.0017-.055.3576-.112.7274-.1264 1.1762-.0142.4368.0404.8909.0932 1.3301.1066.887.216 1.8003-.2075 2.7014a3.5272 3.5272 0 0 1-.1876-.3856c-.0527-.1276-.1669-.3326-.3251-.6162-.6156-1.1041-2.0574-3.6896-1.3193-4.7446.3795-.5427 1.3408-.5661 2.1781-.463zm.2284 7.0137a12.3762 12.3762 0 0 0-.0853-.1074l-.0355-.0444c.7262-1.1995.5842-2.3862.4578-3.4385-.0519-.4318-.1009-.8396-.0885-1.2226.0129-.4061.0666-.7543.1185-1.0911.0639-.415.1288-.8443.1109-1.3505.0134-.0531.0188-.1158.0118-.1902-.0457-.4855-.5999-1.938-1.7294-3.253-.6076-.7073-1.4896-1.4972-2.6889-2.0395.5251-.1066 1.2328-.2035 2.0244-.1859 2.0515.0456 3.6746.8135 4.8242 2.2824a.908.908 0 0 1 .0667.1002c.7231 1.3556-.2762 6.2751-2.9867 10.5405zm-8.8166-6.1162c-.025.1794-.3089.4225-.6211.4225a.5821.5821 0 0 1-.0809-.0056c-.1873-.026-.3765-.144-.5059-.3156-.0458-.0605-.1203-.178-.1055-.2844.0055-.0401.0261-.0985.0925-.1488.1182-.0894.3518-.1226.6096-.0867.3163.0441.6426.1938.6113.4186zm7.9305-.4114c.0111.0792-.049.201-.1531.3102-.0683.0717-.212.1961-.4079.2232a.5456.5456 0 0 1-.075.0052c-.2935 0-.5414-.2344-.5607-.3717-.024-.1765.2641-.3106.5611-.352.297-.0414.6111.0088.6356.1851z"/></symbol>
+<symbol id="si-postman" viewBox="0 0 24 24"><path fill="currentColor" d="M13.527.099C6.955-.744.942 3.9.099 10.473c-.843 6.572 3.8 12.584 10.373 13.428 6.573.843 12.587-3.801 13.428-10.374C24.744 6.955 20.101.943 13.527.099zm2.471 7.485a.855.855 0 0 0-.593.25l-4.453 4.453-.307-.307-.643-.643c4.389-4.376 5.18-4.418 5.996-3.753zm-4.863 4.861l4.44-4.44a.62.62 0 1 1 .847.903l-4.699 4.125-.588-.588zm.33.694l-1.1.238a.06.06 0 0 1-.067-.032.06.06 0 0 1 .01-.073l.645-.645.512.512zm-2.803-.459l1.172-1.172.879.878-1.979.426a.074.074 0 0 1-.085-.039.072.072 0 0 1 .013-.093zm-3.646 6.058a.076.076 0 0 1-.069-.083.077.077 0 0 1 .022-.046h.002l.946-.946 1.222 1.222-2.123-.147zm2.425-1.256a.228.228 0 0 0-.117.256l.203.865a.125.125 0 0 1-.211.117h-.003l-.934-.934-.294-.295 3.762-3.758 1.82-.393.874.874c-1.255 1.102-2.971 2.201-5.1 3.268zm5.279-3.428h-.002l-.839-.839 4.699-4.125a.952.952 0 0 0 .119-.127c-.148 1.345-2.029 3.245-3.977 5.091zm3.657-6.46l-.003-.002a1.822 1.822 0 0 1 2.459-2.684l-1.61 1.613a.119.119 0 0 0 0 .169l1.247 1.247a1.817 1.817 0 0 1-2.093-.343zm2.578 0a1.714 1.714 0 0 1-.271.218h-.001l-1.207-1.207 1.533-1.533c.661.72.637 1.832-.054 2.522zM18.855 6.05a.143.143 0 0 0-.053.157.416.416 0 0 1-.053.45.14.14 0 0 0 .023.197.141.141 0 0 0 .084.03.14.14 0 0 0 .106-.05.691.691 0 0 0 .087-.751.138.138 0 0 0-.194-.033z"/></symbol>
+<symbol id="si-python" viewBox="0 0 24 24"><path fill="currentColor" d="M11.858 0c-.978.005-1.913.088-2.736.234C6.7.662 6.26 1.558 6.26 3.21v2.182h5.725v.727H4.111c-1.664 0-3.121 1-3.577 2.903-.526 2.181-.549 3.542 0 5.82.407 1.694 1.379 2.902 3.043 2.902h1.969v-2.616c0-1.89 1.635-3.557 3.576-3.557h5.72c1.591 0 2.862-1.31 2.862-2.91v-5.45c0-1.553-1.309-2.718-2.863-2.977A18 18 0 0 0 11.858 0M8.762 1.755c.591 0 1.074.491 1.074 1.095 0 .601-.483 1.087-1.074 1.087A1.08 1.08 0 0 1 7.688 2.85c0-.604.48-1.095 1.074-1.095m9.656 4.364v2.543c0 1.971-1.671 3.63-3.577 3.63H9.122c-1.566 0-2.862 1.34-2.862 2.91v5.452c0 1.551 1.349 2.464 2.862 2.91 1.813.532 3.55.628 5.72 0 1.44-.418 2.862-1.258 2.862-2.91V18.47h-5.719v-.727h8.582c1.664 0 2.284-1.16 2.862-2.903.598-1.793.573-3.518 0-5.819-.41-1.656-1.196-2.903-2.862-2.903zm-3.216 13.807a1.08 1.08 0 0 1 1.074 1.088c0 .604-.48 1.094-1.074 1.094-.592 0-1.075-.49-1.075-1.094 0-.601.483-1.088 1.075-1.088"/></symbol>
+<symbol id="si-react" viewBox="0 0 24 24"><path fill="currentColor" d="M14.23 12.004a2.236 2.236 0 0 1-2.235 2.236 2.236 2.236 0 0 1-2.236-2.236 2.236 2.236 0 0 1 2.235-2.236 2.236 2.236 0 0 1 2.236 2.236zm2.648-10.69c-1.346 0-3.107.96-4.888 2.622-1.78-1.653-3.542-2.602-4.887-2.602-.41 0-.783.093-1.106.278-1.375.793-1.683 3.264-.973 6.365C1.98 8.917 0 10.42 0 12.004c0 1.59 1.99 3.097 5.043 4.03-.704 3.113-.39 5.588.988 6.38.32.187.69.275 1.102.275 1.345 0 3.107-.96 4.888-2.624 1.78 1.654 3.542 2.603 4.887 2.603.41 0 .783-.09 1.106-.275 1.374-.792 1.683-3.263.973-6.365C22.02 15.096 24 13.59 24 12.004c0-1.59-1.99-3.097-5.043-4.032.704-3.11.39-5.587-.988-6.38-.318-.184-.688-.277-1.092-.278zm-.005 1.09v.006c.225 0 .406.044.558.127.666.382.955 1.835.73 3.704-.054.46-.142.945-.25 1.44-.96-.236-2.006-.417-3.107-.534-.66-.905-1.345-1.727-2.035-2.447 1.592-1.48 3.087-2.292 4.105-2.295zm-9.77.02c1.012 0 2.514.808 4.11 2.28-.686.72-1.37 1.537-2.02 2.442-1.107.117-2.154.298-3.113.538-.112-.49-.195-.964-.254-1.42-.23-1.868.054-3.32.714-3.707.19-.09.4-.127.563-.132zm4.882 3.05c.455.468.91.992 1.36 1.564-.44-.02-.89-.034-1.345-.034-.46 0-.915.01-1.36.034.44-.572.895-1.096 1.345-1.565zM12 8.1c.74 0 1.477.034 2.202.093.406.582.802 1.203 1.183 1.86.372.64.71 1.29 1.018 1.946-.308.655-.646 1.31-1.013 1.95-.38.66-.773 1.288-1.18 1.87-.728.063-1.466.098-2.21.098-.74 0-1.477-.035-2.202-.093-.406-.582-.802-1.204-1.183-1.86-.372-.64-.71-1.29-1.018-1.946.303-.657.646-1.313 1.013-1.954.38-.66.773-1.286 1.18-1.868.728-.064 1.466-.098 2.21-.098zm-3.635.254c-.24.377-.48.763-.704 1.16-.225.39-.435.782-.635 1.174-.265-.656-.49-1.31-.676-1.947.64-.15 1.315-.283 2.015-.386zm7.26 0c.695.103 1.365.23 2.006.387-.18.632-.405 1.282-.66 1.933-.2-.39-.41-.783-.64-1.174-.225-.392-.465-.774-.705-1.146zm3.063.675c.484.15.944.317 1.375.498 1.732.74 2.852 1.708 2.852 2.476-.005.768-1.125 1.74-2.857 2.475-.42.18-.88.342-1.355.493-.28-.958-.646-1.956-1.1-2.98.45-1.017.81-2.01 1.085-2.964zm-13.395.004c.278.96.645 1.957 1.1 2.98-.45 1.017-.812 2.01-1.086 2.964-.484-.15-.944-.318-1.37-.5-1.732-.737-2.852-1.706-2.852-2.474 0-.768 1.12-1.742 2.852-2.476.42-.18.88-.342 1.356-.494zm11.678 4.28c.265.657.49 1.312.676 1.948-.64.157-1.316.29-2.016.39.24-.375.48-.762.705-1.158.225-.39.435-.788.636-1.18zm-9.945.02c.2.392.41.783.64 1.175.23.39.465.772.705 1.143-.695-.102-1.365-.23-2.006-.386.18-.63.406-1.282.66-1.933zM17.92 16.32c.112.493.2.968.254 1.423.23 1.868-.054 3.32-.714 3.708-.147.09-.338.128-.563.128-1.012 0-2.514-.807-4.11-2.28.686-.72 1.37-1.536 2.02-2.44 1.107-.118 2.154-.3 3.113-.54zm-11.83.01c.96.234 2.006.415 3.107.532.66.905 1.345 1.727 2.035 2.446-1.595 1.483-3.092 2.295-4.11 2.295-.22-.005-.406-.05-.553-.132-.666-.38-.955-1.834-.73-3.703.054-.46.142-.944.25-1.438zm4.56.64c.44.02.89.034 1.345.034.46 0 .915-.01 1.36-.034-.44.572-.895 1.095-1.345 1.565-.455-.47-.91-.993-1.36-1.565z"/></symbol>
+<symbol id="si-render" viewBox="0 0 24 24"><path fill="currentColor" d="M18.263.007c-3.121-.147-5.744 2.109-6.192 5.082-.018.138-.045.272-.067.405-.696 3.703-3.936 6.507-7.827 6.507-1.388 0-2.691-.356-3.825-.979a.2024.2024 0 0 0-.302.178V24H12v-8.999c0-1.656 1.338-3 2.987-3h2.988c3.382 0 6.103-2.817 5.97-6.244-.12-3.084-2.61-5.603-5.682-5.75"/></symbol>
+<symbol id="si-tailwindcss" viewBox="0 0 24 24"><path fill="currentColor" d="M12.001,4.8c-3.2,0-5.2,1.6-6,4.8c1.2-1.6,2.6-2.2,4.2-1.8c0.913,0.228,1.565,0.89,2.288,1.624 C13.666,10.618,15.027,12,18.001,12c3.2,0,5.2-1.6,6-4.8c-1.2,1.6-2.6,2.2-4.2,1.8c-0.913-0.228-1.565-0.89-2.288-1.624 C16.337,6.182,14.976,4.8,12.001,4.8z M6.001,12c-3.2,0-5.2,1.6-6,4.8c1.2-1.6,2.6-2.2,4.2-1.8c0.913,0.228,1.565,0.89,2.288,1.624 c1.177,1.194,2.538,2.576,5.512,2.576c3.2,0,5.2-1.6,6-4.8c-1.2,1.6-2.6,2.2-4.2,1.8c-0.913-0.228-1.565-0.89-2.288-1.624 C10.337,13.382,8.976,12,6.001,12z"/></symbol>
+<symbol id="si-vercel" viewBox="0 0 24 24"><path fill="currentColor" d="m12 1.608 12 20.784H0Z"/></symbol>
+<symbol id="si-wordpress" viewBox="0 0 24 24"><path fill="currentColor" d="M21.469 6.825c.84 1.537 1.318 3.3 1.318 5.175 0 3.979-2.156 7.456-5.363 9.325l3.295-9.527c.615-1.54.82-2.771.82-3.864 0-.405-.026-.78-.07-1.11m-7.981.105c.647-.03 1.232-.105 1.232-.105.582-.075.514-.93-.067-.899 0 0-1.755.135-2.88.135-1.064 0-2.85-.15-2.85-.15-.585-.03-.661.855-.075.885 0 0 .54.061 1.125.09l1.68 4.605-2.37 7.08L5.354 6.9c.649-.03 1.234-.1 1.234-.1.585-.075.516-.93-.065-.896 0 0-1.746.138-2.874.138-.2 0-.438-.008-.69-.015C4.911 3.15 8.235 1.215 12 1.215c2.809 0 5.365 1.072 7.286 2.833-.046-.003-.091-.009-.141-.009-1.06 0-1.812.923-1.812 1.914 0 .89.513 1.643 1.06 2.531.411.72.89 1.643.89 2.977 0 .915-.354 1.994-.821 3.479l-1.075 3.585-3.9-11.61.001.014zM12 22.784c-1.059 0-2.081-.153-3.048-.437l3.237-9.406 3.315 9.087c.024.053.05.101.078.149-1.12.393-2.325.609-3.582.609M1.211 12c0-1.564.336-3.05.935-4.39L7.29 21.709C3.694 19.96 1.212 16.271 1.211 12M12 0C5.385 0 0 5.385 0 12s5.385 12 12 12 12-5.385 12-12S18.615 0 12 0"/></symbol>
+<symbol id="i-arrow-down" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round"><path d="M12 5v14"/> <path d="m19 12-7 7-7-7"/></symbol>
+<symbol id="i-arrow-up-right" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round"><path d="M7 7h10v10"/> <path d="M7 17 17 7"/></symbol>
+<symbol id="i-arrow-up" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round"><path d="m5 12 7-7 7 7"/> <path d="M12 19V5"/></symbol>
+<symbol id="i-briefcase" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round"><path d="M16 20V4a2 2 0 0 0-2-2h-4a2 2 0 0 0-2 2v16"/> <rect width="20" height="14" x="2" y="6" rx="2"/></symbol>
+<symbol id="i-check" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round"><path d="M20 6 9 17l-5-5"/></symbol>
+<symbol id="i-circle-alert" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="10"/> <line x1="12" x2="12" y1="8" y2="12"/> <line x1="12" x2="12.01" y1="16" y2="16"/></symbol>
+<symbol id="i-cloud" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round"><path d="M17.5 19H9a7 7 0 1 1 6.71-9h1.79a4.5 4.5 0 1 1 0 9"/></symbol>
+<symbol id="i-code-xml" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round"><path d="m18 16 4-4-4-4"/> <path d="m6 8-4 4 4 4"/> <path d="m14.5 4-5 16"/></symbol>
+<symbol id="i-database" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round"><ellipse cx="12" cy="5" rx="9" ry="3"/> <path d="M3 5v14a9 3 0 0 0 18 0V5"/> <path d="M3 12a9 3 0 0 0 18 0"/></symbol>
+<symbol id="i-download" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round"><path d="M12 15V3"/> <path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"/> <path d="m7 10 5 5 5-5"/></symbol>
+<symbol id="i-external-link" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round"><path d="M15 3h6v6"/> <path d="M10 14 21 3"/> <path d="M18 13v6a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h6"/></symbol>
+<symbol id="i-file-text" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round"><path d="M6 22a2 2 0 0 1-2-2V4a2 2 0 0 1 2-2h8a2.4 2.4 0 0 1 1.704.706l3.588 3.588A2.4 2.4 0 0 1 20 8v12a2 2 0 0 1-2 2z"/> <path d="M14 2v5a1 1 0 0 0 1 1h5"/> <path d="M10 9H8"/> <path d="M16 13H8"/> <path d="M16 17H8"/></symbol>
+<symbol id="i-gauge" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round"><path d="m12 14 4-4"/> <path d="M3.34 19a10 10 0 1 1 17.32 0"/></symbol>
+<symbol id="i-git-fork" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="18" r="3"/> <circle cx="6" cy="6" r="3"/> <circle cx="18" cy="6" r="3"/> <path d="M18 9v2c0 .6-.4 1-1 1H7c-.6 0-1-.4-1-1V9"/> <path d="M12 12v3"/></symbol>
+<symbol id="i-github" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round"><path d="M15 22v-4a4.8 4.8 0 0 0-1-3.5c3 0 6-2 6-5.5.08-1.25-.27-2.48-1-3.5.28-1.15.28-2.35 0-3.5 0 0-1 0-3 1.5-2.64-.5-5.36-.5-8 0C6 2 5 2 5 2c-.3 1.15-.3 2.35 0 3.5A5.403 5.403 0 0 0 4 9c0 3.5 3 5.5 6 5.5-.39.49-.68 1.05-.85 1.65-.17.6-.22 1.23-.15 1.85v4"/> <path d="M9 18c-4.51 2-5-2-7-2"/></symbol>
+<symbol id="i-graduation-cap" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round"><path d="M21.42 10.922a1 1 0 0 0-.019-1.838L12.83 5.18a2 2 0 0 0-1.66 0L2.6 9.08a1 1 0 0 0 0 1.832l8.57 3.908a2 2 0 0 0 1.66 0z"/> <path d="M22 10v6"/> <path d="M6 12.5V16a6 3 0 0 0 12 0v-3.5"/></symbol>
+<symbol id="i-layers" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round"><path d="M12.83 2.18a2 2 0 0 0-1.66 0L2.6 6.08a1 1 0 0 0 0 1.83l8.58 3.91a2 2 0 0 0 1.66 0l8.58-3.9a1 1 0 0 0 0-1.83z"/> <path d="M2 12a1 1 0 0 0 .58.91l8.6 3.91a2 2 0 0 0 1.65 0l8.58-3.9A1 1 0 0 0 22 12"/> <path d="M2 17a1 1 0 0 0 .58.91l8.6 3.91a2 2 0 0 0 1.65 0l8.58-3.9A1 1 0 0 0 22 17"/></symbol>
+<symbol id="i-layout-dashboard" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round"><rect width="7" height="9" x="3" y="3" rx="1"/> <rect width="7" height="5" x="14" y="3" rx="1"/> <rect width="7" height="9" x="14" y="12" rx="1"/> <rect width="7" height="5" x="3" y="16" rx="1"/></symbol>
+<symbol id="i-linkedin" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round"><path d="M16 8a6 6 0 0 1 6 6v7h-4v-7a2 2 0 0 0-2-2 2 2 0 0 0-2 2v7h-4v-7a6 6 0 0 1 6-6z"/> <rect width="4" height="12" x="2" y="9"/> <circle cx="4" cy="4" r="2"/></symbol>
+<symbol id="i-loader-circle" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round"><path d="M21 12a9 9 0 1 1-6.219-8.56"/></symbol>
+<symbol id="i-mail" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round"><path d="m22 7-8.991 5.727a2 2 0 0 1-2.009 0L2 7"/> <rect x="2" y="4" width="20" height="16" rx="2"/></symbol>
+<symbol id="i-map-pin" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round"><path d="M20 10c0 4.993-5.539 10.193-7.399 11.799a1 1 0 0 1-1.202 0C9.539 20.193 4 14.993 4 10a8 8 0 0 1 16 0"/> <circle cx="12" cy="10" r="3"/></symbol>
+<symbol id="i-menu" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round"><path d="M4 5h16"/> <path d="M4 12h16"/> <path d="M4 19h16"/></symbol>
+<symbol id="i-message-circle" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round"><path d="M2.992 16.342a2 2 0 0 1 .094 1.167l-1.065 3.29a1 1 0 0 0 1.236 1.168l3.413-.998a2 2 0 0 1 1.099.092 10 10 0 1 0-4.777-4.719"/></symbol>
+<symbol id="i-minus" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14"/></symbol>
+<symbol id="i-monitor-smartphone" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round"><path d="M10 14v4"/> <path d="M18 5a2 2 0 0 0-2-2H4a2 2 0 0 0-2 2v7a2 2 0 0 0 2 2h7"/> <path d="M7 18h4"/> <rect x="15" y="9" width="7" height="12" rx="2"/></symbol>
+<symbol id="i-phone" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round"><path d="M13.832 16.568a1 1 0 0 0 1.213-.303l.355-.465A2 2 0 0 1 17 15h3a2 2 0 0 1 2 2v3a2 2 0 0 1-2 2A18 18 0 0 1 2 4a2 2 0 0 1 2-2h3a2 2 0 0 1 2 2v3a2 2 0 0 1-.8 1.6l-.468.351a1 1 0 0 0-.292 1.233 14 14 0 0 0 6.392 6.384"/></symbol>
+<symbol id="i-plus" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14"/> <path d="M12 5v14"/></symbol>
+<symbol id="i-search-check" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round"><path d="m8 11 2 2 4-4"/> <circle cx="11" cy="11" r="8"/> <path d="m21 21-4.3-4.3"/></symbol>
+<symbol id="i-send" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round"><path d="M10.03 15.76a3 3 0 0 0-1.8-1.8l-5.71-2.08a1 1 0 0 1 .1-1.8l17-7a1 1 0 0 1 1.3 1.3l-7 17a1 1 0 0 1-1.86-.04z"/> <path d="M20.7 3.3 9.34 14.66"/></symbol>
+<symbol id="i-server" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round"><rect width="20" height="8" x="2" y="2" rx="2" ry="2"/> <rect width="20" height="8" x="2" y="14" rx="2" ry="2"/> <line x1="6" x2="6.01" y1="6" y2="6"/> <line x1="6" x2="6.01" y1="18" y2="18"/></symbol>
+<symbol id="i-shield-check" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round"><path d="M20 13c0 5-3.5 7.5-7.66 8.95a1 1 0 0 1-.67-.01C7.5 20.5 4 18 4 13V6a1 1 0 0 1 1-1c2 0 4.5-1.2 6.24-2.72a1.17 1.17 0 0 1 1.52 0C14.51 3.81 17 5 19 5a1 1 0 0 1 1 1z"/> <path d="m9 12 2 2 4-4"/></symbol>
+<symbol id="i-sparkles" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round"><path d="M11.017 2.814a1 1 0 0 1 1.966 0l1.051 5.558a2 2 0 0 0 1.594 1.594l5.558 1.051a1 1 0 0 1 0 1.966l-5.558 1.051a2 2 0 0 0-1.594 1.594l-1.051 5.558a1 1 0 0 1-1.966 0l-1.051-5.558a2 2 0 0 0-1.594-1.594l-5.558-1.051a1 1 0 0 1 0-1.966l5.558-1.051a2 2 0 0 0 1.594-1.594z"/> <path d="M20 2v4"/> <path d="M22 4h-4"/> <circle cx="4" cy="20" r="2"/></symbol>
+<symbol id="i-star" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round"><path d="M11.525 2.295a.53.53 0 0 1 .95 0l2.31 4.679a2.12 2.12 0 0 0 1.595 1.16l5.166.756a.53.53 0 0 1 .294.904l-3.736 3.638a2.12 2.12 0 0 0-.611 1.878l.882 5.14a.53.53 0 0 1-.771.56l-4.618-2.428a2.12 2.12 0 0 0-1.973 0L6.396 21.01a.53.53 0 0 1-.77-.56l.881-5.139a2.12 2.12 0 0 0-.611-1.879L2.16 9.795a.53.53 0 0 1 .294-.906l5.165-.755a2.12 2.12 0 0 0 1.597-1.16z"/></symbol>
+<symbol id="i-users" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round"><path d="M16 21v-2a4 4 0 0 0-4-4H6a4 4 0 0 0-4 4v2"/> <path d="M16 3.128a4 4 0 0 1 0 7.744"/> <path d="M22 21v-2a4 4 0 0 0-3-3.87"/> <circle cx="9" cy="7" r="4"/></symbol>
+<symbol id="i-wrench" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round"><path d="M14.7 6.3a1 1 0 0 0 0 1.4l1.6 1.6a1 1 0 0 0 1.4 0l3.106-3.105c.32-.322.863-.22.983.218a6 6 0 0 1-8.259 7.057l-7.91 7.91a1 1 0 0 1-2.999-3l7.91-7.91a6 6 0 0 1 7.057-8.259c.438.12.54.662.219.984z"/></symbol>
+<symbol id="i-x" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round"><path d="M18 6 6 18"/> <path d="m6 6 12 12"/></symbol>
+<symbol id="i-zap" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round"><path d="M15.914 4a1.5 1.5 0 0 0-2.474-1.561l-9 9A1.5 1.5 0 0 0 5.5 14h4.002a.5.5 0 0 1 .471.666L8.086 20a1.5 1.5 0 0 0 2.475 1.56l9-9A1.5 1.5 0 0 0 18.5 10h-3.997a.5.5 0 0 1-.472-.667z"/></symbol>
+</svg>
+<a class="skip-link" href="#main">Skip to content</a>
+<div class="cursor-glow" aria-hidden="true"></div>
 
-<!-- LOADER -->
-<div id="loader">
-  <div class="loader-logo">PW.</div>
-  <div class="loader-bar"><div class="loader-fill"></div></div>
-</div>
-
-<!-- BACK TO TOP -->
-<button id="back-top" onclick="window.scrollTo({top:0,behavior:'smooth'})">↑</button>
-
-<!-- NAVBAR -->
-<nav id="navbar">
-  <div class="nav-logo">PW.</div>
-  <ul class="nav-links" id="navLinks">
-    <li><a href="#about">About</a></li>
-    <li><a href="#skills">Skills</a></li>
-    <li><a href="#experience">Experience</a></li>
-    <li><a href="#projects">Projects</a></li>
-    <li><a href="#github">GitHub</a></li>
-    <li><a href="#services">Services</a></li>
-    <li><a href="#contact">Contact</a></li>
-  </ul>
-  <div style="display:flex;gap:1rem;align-items:center;">
-    <a class="nav-cta" href="#contact">Hire Me</a>
-    <div class="hamburger" id="hamburger" onclick="toggleMenu()">
-      <span></span><span></span><span></span>
-    </div>
-  </div>
-</nav>
-
-<!-- HERO -->
-<section id="hero">
-  <div class="hero-orb orb1"></div>
-  <div class="hero-orb orb2"></div>
-  <div class="hero-orb orb3"></div>
-  <div class="hero-badge"><span class="badge-dot"></span> Available for new projects</div>
-  <h1 class="hero-name">Pratik <span>Walunj</span></h1>
-  <div class="hero-role">Full Stack MERN Developer</div>
-  <div class="typing-wrap" id="typing"><span id="typed"></span><span class="typing-cursor">|</span></div>
-  <p class="hero-desc">Building production-grade web applications that serve real users. From responsive UIs to scalable backends — I ship full-stack experiences end-to-end.</p>
-  <div class="hero-btns">
-    <a class="btn-primary" href="#projects">View Projects <span>→</span></a>
-    <a class="btn-secondary" href="#contact">Contact Me</a>
-    <a class="btn-secondary cv-btn" 
-       href="./assets/Pratik_Resume.pdf" 
-       download="Pratik-Walunj-Resume">
-       <span>⬇</span> Download CV
+<!-- ================= NAVIGATION ================= -->
+<header class="nav" id="nav">
+  <div class="container nav-inner">
+    <a class="logo" href="#home" aria-label="Pratik Walunj — back to top">
+      <span class="logo-mark" aria-hidden="true">PW</span>
+      <span class="logo-text">Pratik Walunj <span>/ Developer</span></span>
     </a>
-  </div>
-  <div class="hero-socials">
-    <a class="social-link" href="https://github.com/pratik-walunj" target="_blank" title="GitHub">⌨</a>
-    <a class="social-link" href="https://www.linkedin.com/in/pratik-walunj-1b3127306/" target="_blank" title="LinkedIn">in</a>
-    <a class="social-link" href="mailto:pratikwalunj487@gmail.com" title="Email">✉</a>
-    <a class="social-link" href="https://wa.me/918010214002" target="_blank" title="WhatsApp">📱</a>
-  </div>
-  <div class="hero-stats">
-    <div class="stat-item">
-      <div class="stat-num" data-count="5">0</div>
-      <div class="stat-label">Production Website</div>
-    </div>
-    <div class="stat-item">
-      <div class="stat-num" data-count="1000">0</div>
-      <div class="stat-label">Monthly Users</div>
-    </div>
-    <div class="stat-item">
-      <div class="stat-num" data-count="15">0</div>
-      <div class="stat-label">APIs Built</div>
-    </div>
-    <div class="stat-item">
-      <div class="stat-num" data-count="35">0</div>
-      <div class="stat-label">% Perf Boost</div>
-    </div>
-  </div>
-  <div class="scroll-indicator">
-    <div class="scroll-line"></div>
-    <span>SCROLL</span>
-  </div>
-</section>
-
-<!-- ABOUT -->
-<section id="about">
-  <div class="section-inner">
-    <div class="about-grid">
-      <div class="about-img-wrap reveal">
-       <div class="about-avatar">
-
-  <img 
-    src="./images/formal_pic_1.png"
-    alt="Pratik Walunj"
-    style="
-      width:100%;
-      height:100%;
-      object-fit:cover;
-      display:block;
-      position:relative;
-      z-index:2;
-    "
-  >
-
-  <div class="about-corner">
-    <div class="num">1+</div>
-    <div class="lbl">Year<br>Exp</div>
-  </div>
-
-</div>
-      </div>
-      <div class="about-text">
-        <div class="section-tag">About Me</div>
-        <h2 class="section-title">Crafting <span>digital experiences</span> that matter</h2>
-        <p>I'm a Full-Stack MERN Developer based in Pune, Maharashtra, currently in my final year of M.Sc. Computer Science at Bharati Vidyapeeth.</p>
-        <p>With 1+ year of hands-on production experience, I've shipped real-world applications across travel, automotive, and finance industries — handling everything from architecture to deployment.</p>
-        <p>I care deeply about performance, clean code, and building products that users love.</p>
-        <div class="about-chips">
-          <span class="chip">📍 Pune, Maharashtra</span>
-          <span class="chip">🎓 M.Sc. CS — Final Year</span>
-          <span class="chip">⚡ 1,000+ Monthly Users</span>
-          <span class="chip">🚀 5+ Production Apps</span>
-          <span class="chip">🔥 MERN Stack</span>
-        </div>
-        <div class="about-edu" style="margin-top:2rem;">
-          <div class="edu-item">
-            <div class="edu-dot"></div>
-            <div>
-              <div class="edu-title">M.Sc. Computer Science (Final Year)</div>
-              <div class="edu-sub">Bharati Vidyapeeth YM College, Pune · 2024–2026</div>
-            </div>
-          </div>
-          <div class="edu-item">
-            <div class="edu-dot" style="background:var(--accent2)"></div>
-            <div>
-              <div class="edu-title">B.Sc. Computer Science</div>
-              <div class="edu-sub">Bharati Vidyapeeth YM College, Pune · CGPA: 8.76 / 10</div>
-            </div>
-          </div>
-        </div>
-      </div>
-    </div>
-  </div>
-</section>
-
-<!-- SKILLS -->
-<section id="skills">
-  <div class="section-inner">
-    <div class="section-tag">Technical Skills</div>
-    <h2 class="section-title reveal">My <span>Tech Arsenal</span></h2>
-    <p class="section-sub reveal">Technologies I work with daily to build production-grade applications.</p>
-    <div class="skills-tabs" style="margin-top:2rem;">
-      <button class="tab-btn active" onclick="filterSkills('all', this)">All</button>
-      <button class="tab-btn" onclick="filterSkills('frontend', this)">Frontend</button>
-      <button class="tab-btn" onclick="filterSkills('backend', this)">Backend</button>
-      <button class="tab-btn" onclick="filterSkills('database', this)">Databases</button>
-      <button class="tab-btn" onclick="filterSkills('tools', this)">Tools</button>
-    </div>
-    <div class="skills-grid" id="skillsGrid">
-      <!-- Frontend -->
-      <div class="skill-card" data-cat="frontend"><div class="skill-icon">⚛️</div><div class="skill-name">React.js</div><div class="skill-level">Advanced</div></div>
-      <div class="skill-card" data-cat="frontend"><div class="skill-icon">🟨</div><div class="skill-name">JavaScript ES6+</div><div class="skill-level">Advanced</div></div>
-      <div class="skill-card" data-cat="frontend"><div class="skill-icon">🌐</div><div class="skill-name">HTML5</div><div class="skill-level">Advanced</div></div>
-      <div class="skill-card" data-cat="frontend"><div class="skill-icon">🎨</div><div class="skill-name">CSS3</div><div class="skill-level">Advanced</div></div>
-      <div class="skill-card" data-cat="frontend"><div class="skill-icon">💨</div><div class="skill-name">Tailwind CSS</div><div class="skill-level">Advanced</div></div>
-      <div class="skill-card" data-cat="frontend"><div class="skill-icon">🅱️</div><div class="skill-name">Bootstrap</div><div class="skill-level">Intermediate</div></div>
-      <div class="skill-card" data-cat="frontend"><div class="skill-icon">📱</div><div class="skill-name">Responsive Design</div><div class="skill-level">Advanced</div></div>
-      <div class="skill-card" data-cat="frontend"><div class="skill-icon">🔄</div><div class="skill-name">Context API</div><div class="skill-level">Intermediate</div></div>
-      <!-- Backend -->
-      <div class="skill-card" data-cat="backend"><div class="skill-icon">🟢</div><div class="skill-name">Node.js</div><div class="skill-level">Advanced</div></div>
-      <div class="skill-card" data-cat="backend"><div class="skill-icon">🚂</div><div class="skill-name">Express.js</div><div class="skill-level">Advanced</div></div>
-      <div class="skill-card" data-cat="backend"><div class="skill-icon">🐘</div><div class="skill-name">PHP</div><div class="skill-level">Intermediate</div></div>
-      <div class="skill-card" data-cat="backend"><div class="skill-icon">🔌</div><div class="skill-name">REST API</div><div class="skill-level">Advanced</div></div>
-      <div class="skill-card" data-cat="backend"><div class="skill-icon">🔐</div><div class="skill-name">JWT Auth</div><div class="skill-level">Advanced</div></div>
-      <div class="skill-card" data-cat="backend"><div class="skill-icon">🐍</div><div class="skill-name">Python / Flask</div><div class="skill-level">Intermediate</div></div>
-      <!-- Database -->
-      <div class="skill-card" data-cat="database"><div class="skill-icon">🍃</div><div class="skill-name">MongoDB</div><div class="skill-level">Advanced</div></div>
-      <div class="skill-card" data-cat="database"><div class="skill-icon">🐬</div><div class="skill-name">MySQL</div><div class="skill-level">Intermediate</div></div>
-      <div class="skill-card" data-cat="database"><div class="skill-icon">🐘</div><div class="skill-name">PostgreSQL</div><div class="skill-level">Intermediate</div></div>
-      <!-- Tools -->
-      <div class="skill-card" data-cat="tools"><div class="skill-icon">🔧</div><div class="skill-name">Git / GitHub</div><div class="skill-level">Advanced</div></div>
-      <div class="skill-card" data-cat="tools"><div class="skill-icon">📮</div><div class="skill-name">Postman</div><div class="skill-level">Advanced</div></div>
-      <div class="skill-card" data-cat="tools"><div class="skill-icon">▲</div><div class="skill-name">Vercel</div><div class="skill-level">Advanced</div></div>
-      <div class="skill-card" data-cat="tools"><div class="skill-icon">☁️</div><div class="skill-name">AWS Basics</div><div class="skill-level">Beginner</div></div>
-      <div class="skill-card" data-cat="tools"><div class="skill-icon">🌐</div><div class="skill-name">WordPress</div><div class="skill-level">Intermediate</div></div>
-    </div>
-  </div>
-</section>
-
-<!-- EXPERIENCE -->
-<section id="experience">
-  <div class="section-inner">
-    <div class="section-tag">Work History</div>
-    <h2 class="section-title reveal">Professional <span>Experience</span></h2>
-    <p class="section-sub reveal">Building real products for real users across multiple industries.</p>
-    <div class="timeline" style="margin-top:3.5rem;">
-      <div class="timeline-item">
-        <div class="timeline-dot active"></div>
-        <div class="timeline-header">
-          <div>
-            <div class="timeline-role">Web Developer</div>
-            <div class="timeline-company">Nepal Tours and Travels</div>
-          </div>
-          <span class="timeline-date">Jan 2026 – Present</span>
-        </div>
-        <ul class="timeline-achievements">
-          <li>Built and deployed nepaltourpackage.online (MERN stack) serving 1,000+ monthly active users with a real-time booking inquiry system</li>
-          <li>Designed 15+ RESTful API endpoints for tour package management, booking inquiries, and JWT-based user authentication</li>
-          <li>Improved website performance by 35% through image optimization, lazy loading, and API response caching (load time: ~4s → ~2.6s)</li>
-          <li>Built admin dashboard enabling client to independently manage 20+ tour packages, reducing update time by 80%</li>
-          <li>Integrated inquiry tracking system capturing 50+ monthly booking leads with automated email notification flow</li>
-        </ul>
-        <div class="exp-tags">
-          <span class="exp-tag">React.js</span>
-          <span class="exp-tag">Node.js</span>
-          <span class="exp-tag">Express.js</span>
-          <span class="exp-tag">MongoDB</span>
-          <span class="exp-tag">JWT</span>
-          <span class="exp-tag">REST API</span>
-          <span class="exp-tag">Admin Dashboard</span>
-        </div>
-      </div>
-      <div class="timeline-item">
-        <div class="timeline-dot"></div>
-        <div class="timeline-header">
-          <div>
-            <div class="timeline-role">Full Stack Web Developer (Intern)</div>
-            <div class="timeline-company">Peackprosys Solution Pvt. Ltd.</div>
-          </div>
-          <span class="timeline-date">Jan 2025 – Jun 2025</span>
-        </div>
-        <ul class="timeline-achievements">
-          <li>Developed and deployed punebypune.com using HTML, CSS, JavaScript, Bootstrap, PHP, and MySQL with full XAMPP server configuration</li>
-          <li>Built responsive frontend and dynamic backend modules with database integration supporting 500+ content entries</li>
-          <li>Delivered the complete project independently — from requirement gathering and UI design to production deployment — in 5 months</li>
-        </ul>
-        <div class="exp-tags">
-          <span class="exp-tag">PHP</span>
-          <span class="exp-tag">MySQL</span>
-          <span class="exp-tag">Bootstrap</span>
-          <span class="exp-tag">JavaScript</span>
-          <span class="exp-tag">XAMPP</span>
-          <span class="exp-tag">Full Deployment</span>
-        </div>
-      </div>
-    </div>
-  </div>
-</section>
-
-<!-- PROJECTS -->
-<section id="projects">
-  <div class="section-inner">
-    <div class="section-tag">Featured Work</div>
-    <h2 class="section-title reveal">Production <span>Projects</span></h2>
-    <p class="section-sub reveal">Real applications shipped for real clients — not just side projects.</p>
-    <div class="projects-grid" style="margin-top:3rem;">
-
-      <div class="project-card reveal">
-        <span class="featured-badge">LIVE</span>
-        <div class="project-image">
-
-     <img 
-      src="./images/image.png" 
-      alt="Nepal Tour Package Project"
-     >
-
-</div>
-        <div class="project-body">
-          <div class="project-title">Nepal Tour Package</div>
-          <div class="project-desc">Full-stack travel booking platform serving 1,000+ monthly users. Real-time booking inquiry system, itinerary management, JWT auth, and admin dashboard.</div>
-          <div class="project-tech">
-            <span class="tech-badge">React.js</span>
-            <span class="tech-badge">Node.js</span>
-            <span class="tech-badge">Express.js</span>
-            <span class="tech-badge">MongoDB</span>
-            <span class="tech-badge">JWT</span>
-          </div>
-          <div class="project-links">
-            <a class="proj-btn proj-btn-primary" href="https://nepaltourpackage.online" target="_blank">🔗 Live Demo</a>
-            <a class="proj-btn proj-btn-ghost" href="https://github.com/pratik-walunj/Nepaltoursandtravels" target="_blank">⌨ GitHub</a>
-          </div>
-        </div>
-      </div>
-
-      <div class="project-card reveal reveal-delay-1">
-        <span class="featured-badge">LIVE</span>
-        <div class="project-image">
-          <img 
-           src="./images/arthviva.png" 
-           alt="Nepal Tour Package Project"
-          >
-      </div>
-        <div class="project-body">
-          <div class="project-title">Arthviva</div>
-          <div class="project-desc">Modern financial/business web platform with premium UI components, responsive design, optimized performance, and mobile-first architecture.</div>
-          <div class="project-tech">
-            <span class="tech-badge">React.js</span>
-            <span class="tech-badge">Tailwind CSS</span>
-            <span class="tech-badge">REST API</span>
-          </div>
-          <div class="project-links">
-            <a class="proj-btn proj-btn-primary" href="https://arthviva.com/" target="_blank">🔗 Live Demo</a>
-            <a class="proj-btn proj-btn-ghost" href="https://github.com/pratik-walunj/arthviva" target="_blank">⌨ GitHub</a>
-          </div>
-        </div>
-      </div>
-
-      <div class="project-card reveal reveal-delay-2">
-         <span class="featured-badge">LIVE</span>
-        <div class="project-image">
-          <img 
-           src="./images/carservices.png" 
-           alt="Nepal Tour Package Project"
-          >
-      </div>
-        <div class="project-body">
-          <div class="project-title">Car Service Gurgaon</div>
-          <div class="project-desc">Automotive service booking platform with service listings, online booking inquiry form, and mobile-first UI optimized for local SEO search traffic.</div>
-          <div class="project-tech">
-            <span class="tech-badge">React.js</span>
-            <span class="tech-badge">Tailwind CSS</span>
-            <span class="tech-badge">Local SEO</span>
-          </div>
-          <div class="project-links">
-            <a class="proj-btn proj-btn-primary" href="https://carservicegurgaon.in/" target="_blank">🔗 Live Demo</a>
-            <a class="proj-btn proj-btn-ghost" href="https://github.com/pratik-walunj/Autoshop" target="_blank">⌨ GitHub</a>
-          </div>
-        </div>
-      </div>
-
-      <div class="project-card reveal reveal-delay-1">
-         <span class="featured-badge">LIVE</span>
-        <div class="project-image">
-          <img 
-           src="./images/weding.png" 
-           alt="Nepal Tour Package Project"
-          >
-      </div>
-        <div class="project-body">
-          <div class="project-title">Wedding Car Rental</div>
-          <div class="project-desc">Full-stack luxury car booking platform with customer inquiry system, availability management, JWT auth, CRUD operations, and admin dashboard.</div>
-          <div class="project-tech">
-            <span class="tech-badge">MongoDB</span>
-            <span class="tech-badge">Express.js</span>
-            <span class="tech-badge">React.js</span>
-            <span class="tech-badge">Node.js</span>
-            <span class="tech-badge">JWT</span>
-          </div>
-          <div class="project-links">
-            <a class="proj-btn proj-btn-primary" href="https://wedding-car-client.vercel.app/" target="_blank">🔗 Live Demo</a>
-            <a class="proj-btn proj-btn-ghost" href="https://github.com/pratik-walunj/Luxury-Wedding-Car" target="_blank">⌨ GitHub</a>
-          </div>
-        </div>
-      </div>
-
-      <div class="project-card reveal reveal-delay-2">
-        <span class="featured-badge">LIVE</span>
-         <div class="project-image">
-          <img 
-           src="./images/Pune.png" 
-           alt="Nepal Tour Package Project"
-          >
-      </div>
-        <div class="project-body">
-          <div class="project-title">PuneByPune</div>
-          <div class="project-desc">Dynamic local platform for Pune developed during internship. Full deployment with PHP backend, MySQL database, and Bootstrap frontend supporting 500+ content entries.</div>
-          <div class="project-tech">
-            <span class="tech-badge">PHP</span>
-            <span class="tech-badge">MySQL</span>
-            <span class="tech-badge">Bootstrap</span>
-            <span class="tech-badge">JavaScript</span>
-          </div>
-          <div class="project-links">
-            <a class="proj-btn proj-btn-primary" href="https://punebypune.com" target="_blank">🔗 Live Demo</a>
-            <a class="proj-btn proj-btn-ghost" href="https://github.com/pratik-walunj/Pune-by-pune" target="_blank">⌨ GitHub</a>
-          </div>
-        </div>
-      </div>
-
-      <!-- SMART TASK MANAGER -->
-<div class="project-card reveal reveal-delay-1">
-
-  <!-- <span class="featured-badge">LIVE</span> -->
-
-  <div class="project-image">
-    <img 
-      src="./images/smart.png" 
-      alt="Smart Task Manager"
-    >
-  </div>
-
-  <div class="project-body">
-
-    <div class="project-title">
-      Smart Task Manager
-    </div>
-
-    <div class="project-desc">
-      Flask-based smart productivity platform with authentication, task analytics, AI-based task suggestions, productivity tracking, streak system, and responsive dashboard UI.
-    </div>
-
-    <div class="project-tech">
-      <span class="tech-badge">Python</span>
-      <span class="tech-badge">Flask</span>
-      <span class="tech-badge">SQLite</span>
-      <span class="tech-badge">SQLAlchemy</span>
-      <span class="tech-badge">Bootstrap</span>
-      <span class="tech-badge">Chart.js</span>
-    </div>
-
-    <div class="project-links">
-
-      <a 
-        class="proj-btn proj-btn-primary" 
-        href="https://smart-task-manager-1-0q0c.onrender.com/" 
-        target="_blank"
-      >
-        🔗 Live Demo
+    <nav aria-label="Primary">
+      <ul class="nav-links">
+        <li><a href="#home" data-nav>Home</a></li>
+        <li><a href="#about" data-nav>About</a></li>
+        <li><a href="#skills" data-nav>Skills</a></li>
+        <li><a href="#experience" data-nav>Experience</a></li>
+        <li><a href="#projects" data-nav>Projects</a></li>
+        <li><a href="#github" data-nav>GitHub</a></li>
+        <li><a href="#contact" data-nav>Contact</a></li>
+      </ul>
+    </nav>
+    <div class="nav-actions">
+      <a class="btn btn-sm btn-primary nav-cta" href="assets/Pratik_Resume.pdf" download="Pratik-Walunj-Resume.pdf">
+        Resume <svg class="icon icon-down" aria-hidden="true"><use href="#i-download"/></svg>
       </a>
-
-      <a 
-        class="proj-btn proj-btn-ghost" 
-        href="https://github.com/pratik-walunj/smart-task-manager" 
-        target="_blank"
-      >
-        ⌨ GitHub
-      </a>
-
+      <button class="menu-btn" id="menuBtn" type="button" aria-expanded="false" aria-controls="mobileMenu" aria-label="Open menu">
+        <svg class="icon icon-open" aria-hidden="true"><use href="#i-menu"/></svg>
+        <svg class="icon icon-close" aria-hidden="true"><use href="#i-x"/></svg>
+      </button>
     </div>
+  </div>
+  <div class="progress" id="progress" aria-hidden="true"></div>
+</header>
 
+<div class="mobile-menu" id="mobileMenu" aria-label="Mobile navigation">
+  <nav aria-label="Mobile">
+    <ol>
+      <li><a href="#home" data-nav>Home</a></li>
+      <li><a href="#about" data-nav>About</a></li>
+      <li><a href="#skills" data-nav>Skills</a></li>
+      <li><a href="#experience" data-nav>Experience</a></li>
+      <li><a href="#projects" data-nav>Projects</a></li>
+      <li><a href="#github" data-nav>GitHub</a></li>
+      <li><a href="#contact" data-nav>Contact</a></li>
+    </ol>
+  </nav>
+  <div class="mobile-menu-foot">
+    <a class="btn btn-primary" href="assets/Pratik_Resume.pdf" download="Pratik-Walunj-Resume.pdf">
+      Download Resume <svg class="icon icon-down" aria-hidden="true"><use href="#i-download"/></svg>
+    </a>
+    <a class="btn btn-ghost" href="mailto:pratikwalunj487@gmail.com">pratikwalunj487@gmail.com</a>
   </div>
 </div>
 
-    </div>
-  </div>
-</section>
+<main id="main">
 
-<!-- GITHUB STATS -->
-<section id="github">
-  <div class="section-inner">
-    <div class="section-tag">Open Source</div>
-    <h2 class="section-title reveal">GitHub <span>Activity</span></h2>
-    <p class="section-sub reveal">Consistent contributor building in public.</p>
-    <div class="github-card reveal" style="margin-top:3rem;">
-      <div style="display:flex;align-items:center;gap:1rem;margin-bottom:1.5rem;justify-content:center;">
-        <div style="width:52px;height:52px;border-radius:50%;background:var(--grad);display:flex;align-items:center;justify-content:center;font-size:1.5rem;font-weight:800;color:#fff;font-family:'Syne',sans-serif;">P</div>
-        <div style="text-align:left;">
-          <div style="font-family:'Syne',sans-serif;font-weight:700;font-size:1.1rem;">pratik-walunj</div>
-          <a href="https://github.com/pratik-walunj" target="_blank" style="font-size:0.8rem;color:var(--accent3);text-decoration:none;">github.com/pratik-walunj →</a>
-        </div>
-      </div>
-      <div class="gh-stats-grid">
-        <div class="gh-stat"><div class="gh-stat-num" id="ghRepos">—</div><div class="gh-stat-label">Repositories</div></div>
-        <div class="gh-stat"><div class="gh-stat-num">5+</div><div class="gh-stat-label">Production Apps</div></div>
-        <div class="gh-stat"><div class="gh-stat-num">15+</div><div class="gh-stat-label">API Endpoints</div></div>
-        <div class="gh-stat"><div class="gh-stat-num">1K+</div><div class="gh-stat-label">Monthly Users</div></div>
-      </div>
-      <div class="contrib-graph">
-        <div style="text-align:left;font-size:0.78rem;color:var(--text3);margin-bottom:1rem;font-family:'JetBrains Mono',monospace;">Contribution Activity — 2025</div>
-        <div class="contrib-grid" id="contribGrid"></div>
-        <div style="display:flex;align-items:center;gap:0.5rem;margin-top:0.75rem;justify-content:flex-end;">
-          <span style="font-size:0.7rem;color:var(--text3);">Less</span>
-          <div style="width:10px;height:10px;border-radius:2px;background:var(--bg2);border:1px solid var(--border);"></div>
-          <div style="width:10px;height:10px;border-radius:2px;" class="contrib-cell l1"></div>
-          <div style="width:10px;height:10px;border-radius:2px;" class="contrib-cell l2"></div>
-          <div style="width:10px;height:10px;border-radius:2px;" class="contrib-cell l3"></div>
-          <div style="width:10px;height:10px;border-radius:2px;" class="contrib-cell l4"></div>
-          <span style="font-size:0.7rem;color:var(--text3);">More</span>
-        </div>
-      </div>
-      <div class="lang-bars">
-        <div style="text-align:left;font-size:0.82rem;color:var(--text2);font-weight:500;margin-bottom:0.25rem;">Top Languages</div>
-        <div class="lang-item"><div class="lang-name">JavaScript</div><div class="lang-bar-wrap"><div class="lang-bar" style="--w:75%"></div></div><div class="lang-pct">75%</div></div>
-        <div class="lang-item"><div class="lang-name">CSS</div><div class="lang-bar-wrap"><div class="lang-bar" style="--w:12%"></div></div><div class="lang-pct">12%</div></div>
-        <div class="lang-item"><div class="lang-name">PHP</div><div class="lang-bar-wrap"><div class="lang-bar" style="--w:8%"></div></div><div class="lang-pct">8%</div></div>
-        <div class="lang-item"><div class="lang-name">HTML</div><div class="lang-bar-wrap"><div class="lang-bar" style="--w:5%"></div></div><div class="lang-pct">5%</div></div>
+<!-- ================= HERO ================= -->
+<section class="hero" id="home" aria-labelledby="hero-title">
+  <div class="hero-bg" aria-hidden="true"><div class="hero-grid"></div><div class="hero-glow"></div></div>
+  <div class="container hero-layout">
+    <div class="hero-copy">
+      <p class="status enter"><span class="status-dot" aria-hidden="true"></span> Open to full-time roles &amp; freelance projects</p>
+      <h1 class="hero-title enter" id="hero-title" style="--d:.08s">Building digital products that <em>solve real problems.</em></h1>
+      <p class="hero-roles enter" style="--d:.12s"><span class="hero-roles-label">I build</span> <span class="rotator" data-words="MERN applications|REST APIs|admin dashboards|SaaS products|fast business websites">MERN applications</span><span class="caret" aria-hidden="true"></span></p>
+      <p class="hero-intro enter" style="--d:.16s">I'm <strong>Pratik Walunj</strong>, a Full-Stack MERN Developer based in Pune, India. I build production-ready web applications, scalable backend systems, and modern digital experiences.</p>
+      <ul class="hero-tags enter" style="--d:.24s" aria-label="Highlights">
+        <li class="tag"><svg class="icon" aria-hidden="true"><use href="#i-layers"/></svg>Full-Stack MERN Developer</li>
+        <li class="tag"><svg class="icon" aria-hidden="true"><use href="#si-react"/></svg>React.js &amp; Node.js</li>
+        <li class="tag"><svg class="icon" aria-hidden="true"><use href="#i-briefcase"/></svg>1+ Year Experience</li>
+        <li class="tag"><svg class="icon" aria-hidden="true"><use href="#i-map-pin"/></svg>Pune, India</li>
+      </ul>
+      <div class="hero-ctas enter" style="--d:.32s">
+        <a class="btn btn-primary" href="#projects">Explore My Work <svg class="icon icon-arrow" aria-hidden="true"><use href="#i-arrow-up-right"/></svg></a>
+        <a class="btn btn-ghost" href="assets/Pratik_Resume.pdf" download="Pratik-Walunj-Resume.pdf">Download Resume <svg class="icon icon-down" aria-hidden="true"><use href="#i-download"/></svg></a>
+        <a class="btn btn-ghost" href="#contact">Let's Connect</a>
       </div>
     </div>
-  </div>
-</section>
 
-<!-- SERVICES -->
-<section id="services">
-  <div class="section-inner">
-    <div class="section-tag">What I Offer</div>
-    <h2 class="section-title reveal">Services & <span>Expertise</span></h2>
-    <p class="section-sub reveal">End-to-end web development services from design to deployment.</p>
-    <div class="services-grid" style="margin-top:3rem;">
-      <div class="service-card reveal">
-        <div class="service-icon">⚛️</div>
-        <div class="service-title">Frontend Development</div>
-        <div class="service-desc">Pixel-perfect, responsive, and high-performance user interfaces with React.js and modern CSS frameworks.</div>
-        <ul class="service-items">
-          <li>React.js SPA / SSR Applications</li>
-          <li>Tailwind CSS & Bootstrap Styling</li>
-          <li>Mobile-first Responsive Design</li>
-          <li>Performance Optimization</li>
-        </ul>
+    <div class="hero-visual enter" style="--d:.2s">
+      <div class="float-badge fb-1" aria-hidden="true"><svg><use href="#si-react"/></svg>React</div>
+      <div class="float-badge fb-2" aria-hidden="true"><svg><use href="#si-nodedotjs"/></svg>Node.js</div>
+      <div class="float-badge fb-3" aria-hidden="true"><svg><use href="#si-mongodb"/></svg>MongoDB</div>
+      <div class="portrait-ring">
+      <figure class="portrait">
+        <img src="images/pratik-walunj-720.webp" srcset="images/pratik-walunj-400.webp 400w, images/pratik-walunj-720.webp 720w" sizes="(min-width: 1000px) 460px, 90vw" width="720" height="671" alt="Portrait of Pratik Walunj" fetchpriority="high" decoding="async">
+        <figcaption class="portrait-caption"><span><b>Pratik Walunj</b>Full-Stack MERN Developer</span><span>PUNE, IN</span></figcaption>
+      </figure>
       </div>
-      <div class="service-card reveal reveal-delay-1">
-        <div class="service-icon">⚙️</div>
-        <div class="service-title">Backend Development</div>
-        <div class="service-desc">Scalable RESTful APIs and server-side logic built with Node.js, Express.js, and secure authentication.</div>
-        <ul class="service-items">
-          <li>REST API Design & Development</li>
-          <li>JWT Authentication Systems</li>
-          <li>Admin Dashboard & CRUD</li>
-          <li>Email Notification Systems</li>
-        </ul>
-      </div>
-      <div class="service-card reveal reveal-delay-2">
-        <div class="service-icon">🍃</div>
-        <div class="service-title">Database Architecture</div>
-        <div class="service-desc">Designing efficient data models and integrations using MongoDB, MySQL, and PostgreSQL for production workloads.</div>
-        <ul class="service-items">
-          <li>MongoDB Schema Design</li>
-          <li>MySQL / PostgreSQL Integration</li>
-          <li>Data Modeling & Optimization</li>
-          <li>Query Performance Tuning</li>
-        </ul>
-      </div>
-      <div class="service-card reveal">
-        <div class="service-icon">🚀</div>
-        <div class="service-title">Full-Stack MERN Apps</div>
-        <div class="service-desc">Complete end-to-end web applications from idea to production deployment on Vercel, Render, or AWS.</div>
-        <ul class="service-items">
-          <li>Full MERN Stack Development</li>
-          <li>CI/CD & Deployment Setup</li>
-          <li>Booking & Inquiry Systems</li>
-          <li>Multi-role Dashboards</li>
-        </ul>
-      </div>
-      <div class="service-card reveal reveal-delay-1">
-        <div class="service-icon">📈</div>
-        <div class="service-title">Performance & SEO</div>
-        <div class="service-desc">Improving Core Web Vitals, load times, and search engine visibility for production websites.</div>
-        <ul class="service-items">
-          <li>Core Web Vitals Optimization</li>
-          <li>Image & Asset Optimization</li>
-          <li>Local SEO Implementation</li>
-          <li>API Response Caching</li>
-        </ul>
-      </div>
-      <div class="service-card reveal reveal-delay-2">
-        <div class="service-icon">🔧</div>
-        <div class="service-title">Maintenance & Support</div>
-        <div class="service-desc">Ongoing technical support, bug fixes, feature additions, and performance monitoring for live applications.</div>
-        <ul class="service-items">
-          <li>Bug Fixes & Hotfixes</li>
-          <li>Feature Development</li>
-          <li>Code Reviews & Refactoring</li>
-          <li>Deployment & DevOps</li>
-        </ul>
+      <div class="stack-card" aria-label="Primary technology stack">
+        <div class="stack-card-head"><span>~/stack</span><span>production</span></div>
+        <div class="stack-row"><span>client</span><span class="logos"><svg aria-label="React"><use href="#si-react"/></svg><svg aria-label="Next.js"><use href="#si-nextdotjs"/></svg><svg aria-label="Tailwind CSS"><use href="#si-tailwindcss"/></svg><em>React · Next</em></span></div>
+        <div class="stack-row"><span>api</span><span class="logos"><svg aria-label="Node.js"><use href="#si-nodedotjs"/></svg><svg aria-label="Express"><use href="#si-express"/></svg><svg aria-label="JWT"><use href="#si-jsonwebtokens"/></svg><em>Node · Express</em></span></div>
+        <div class="stack-row"><span>data</span><span class="logos"><svg aria-label="MongoDB"><use href="#si-mongodb"/></svg><svg aria-label="PostgreSQL"><use href="#si-postgresql"/></svg><svg aria-label="MySQL"><use href="#si-mysql"/></svg><em>Mongo · SQL</em></span></div>
+        <div class="stack-row"><span>deploy</span><span class="logos"><svg aria-label="Vercel"><use href="#si-vercel"/></svg><svg aria-label="Render"><use href="#si-render"/></svg><svg aria-label="Git"><use href="#si-git"/></svg><em>Vercel · Render</em></span></div>
       </div>
     </div>
   </div>
 </section>
 
-<!-- CONTACT -->
-<section id="contact">
-  <div class="section-inner">
-
-    <div class="section-tag">Get In Touch</div>
-
-    <h2 class="section-title reveal">
-      Let's Build <span>Together</span>
-    </h2>
-
-    <p class="section-sub reveal">
-      Have a project in mind? I'm available for freelance and full-time opportunities.
-    </p>
-
-    <div class="contact-grid" style="margin-top:3.5rem;">
-
-      <!-- CONTACT INFO -->
-      <div class="contact-info">
-
-        <h3>Ready to collaborate?</h3>
-
-        <p>
-          I'm always open to discussing new projects, creative ideas,
-          or opportunities to be part of your team. Let's talk!
-        </p>
-
-        <div class="contact-links">
-
-          <a class="contact-link-item"
-             href="mailto:pratikwalunj487@gmail.com">
-
-            <div class="contact-icon purple">✉</div>
-
-            <div>
-              <div class="contact-link-text">Email</div>
-              <div class="contact-link-sub">
-                pratikwalunj487@gmail.com
-              </div>
-            </div>
-
-          </a>
-
-          <a class="contact-link-item"
-             href="https://wa.me/918010214002"
-             target="_blank">
-
-            <div class="contact-icon green">📱</div>
-
-            <div>
-              <div class="contact-link-text">WhatsApp</div>
-              <div class="contact-link-sub">
-                +91 80102 14002
-              </div>
-            </div>
-
-          </a>
-
-          <a class="contact-link-item"
-             href="https://www.linkedin.com/in/pratik-walunj-1b3127306/"
-             target="_blank">
-
-            <div class="contact-icon blue">in</div>
-
-            <div>
-              <div class="contact-link-text">LinkedIn</div>
-              <div class="contact-link-sub">
-                linkedin.com/in/pratik-walunj
-              </div>
-            </div>
-
-          </a>
-
-          <a class="contact-link-item"
-             href="https://github.com/pratik-walunj"
-             target="_blank">
-
-            <div class="contact-icon purple">⌨</div>
-
-            <div>
-              <div class="contact-link-text">GitHub</div>
-              <div class="contact-link-sub">
-                github.com/pratik-walunj
-              </div>
-            </div>
-
-          </a>
-
-        </div>
-      </div>
-
-      <!-- WORKING CONTACT FORM -->
-      <div class="contact-form">
-
-  <form action="https://api.web3forms.com/submit" method="POST">
-
-    <!-- Your Access Key -->
-    <input type="hidden"
-           name="access_key"
-           value="d3667cb5-db66-4041-b467-d0737b7dce43">
-
-    <!-- Optional -->
-    <input type="hidden"
-           name="subject"
-           value="New Portfolio Contact Message">
-
-    <input type="hidden"
-           name="from_name"
-           value="Pratik Portfolio Website">
-
-    <!-- Redirect After Submit -->
-    <input type="hidden"
-           name="redirect"
-           value="https://pratikwalunj.netlify.app/">
-
-    <div class="form-row">
-
-      <div class="form-group">
-        <label>Full Name</label>
-
-        <input type="text"
-               name="name"
-               placeholder="John Doe"
-               required>
-      </div>
-
-      <div class="form-group">
-        <label>Email Address</label>
-
-        <input type="email"
-               name="email"
-               placeholder="john@example.com"
-               required>
-      </div>
-
-    </div>
-
-    <div class="form-group">
-
-      <label>Subject</label>
-
-      <input type="text"
-             name="user_subject"
-             placeholder="Project Inquiry / Job Opportunity"
-             required>
-
-    </div>
-
-    <div class="form-group">
-
-      <label>Message</label>
-
-      <textarea name="message"
-                placeholder="Tell me about your project, timeline, and budget..."
-                required></textarea>
-
-    </div>
-
-    <button class="form-submit" type="submit">
-      Send Message →
-    </button>
-
-  </form>
-
+<!-- ================= TECH MARQUEE ================= -->
+<div class="marquee" role="region" aria-label="Technologies I work with">
+  <div class="marquee-track">
+    <ul><li><svg aria-hidden="true"><use href="#si-react"/></svg>React</li><li><svg aria-hidden="true"><use href="#si-nextdotjs"/></svg>Next.js</li><li><svg aria-hidden="true"><use href="#si-nodedotjs"/></svg>Node.js</li><li><svg aria-hidden="true"><use href="#si-express"/></svg>Express</li><li><svg aria-hidden="true"><use href="#si-mongodb"/></svg>MongoDB</li><li><svg aria-hidden="true"><use href="#si-postgresql"/></svg>PostgreSQL</li><li><svg aria-hidden="true"><use href="#si-mysql"/></svg>MySQL</li><li><svg aria-hidden="true"><use href="#si-tailwindcss"/></svg>Tailwind CSS</li><li><svg aria-hidden="true"><use href="#si-javascript"/></svg>JavaScript</li><li><svg aria-hidden="true"><use href="#si-python"/></svg>Python</li><li><svg aria-hidden="true"><use href="#si-git"/></svg>Git</li><li><svg aria-hidden="true"><use href="#si-vercel"/></svg>Vercel</li></ul>
+    <ul aria-hidden="true"><li><svg aria-hidden="true"><use href="#si-react"/></svg>React</li><li><svg aria-hidden="true"><use href="#si-nextdotjs"/></svg>Next.js</li><li><svg aria-hidden="true"><use href="#si-nodedotjs"/></svg>Node.js</li><li><svg aria-hidden="true"><use href="#si-express"/></svg>Express</li><li><svg aria-hidden="true"><use href="#si-mongodb"/></svg>MongoDB</li><li><svg aria-hidden="true"><use href="#si-postgresql"/></svg>PostgreSQL</li><li><svg aria-hidden="true"><use href="#si-mysql"/></svg>MySQL</li><li><svg aria-hidden="true"><use href="#si-tailwindcss"/></svg>Tailwind CSS</li><li><svg aria-hidden="true"><use href="#si-javascript"/></svg>JavaScript</li><li><svg aria-hidden="true"><use href="#si-python"/></svg>Python</li><li><svg aria-hidden="true"><use href="#si-git"/></svg>Git</li><li><svg aria-hidden="true"><use href="#si-vercel"/></svg>Vercel</li></ul>
+  </div>
 </div>
 
+<!-- ================= STATS ================= -->
+<section class="stats" aria-label="Key achievements">
+  <div class="container">
+    <dl class="stats-grid">
+      <div class="stat spot reveal"><dt class="sr-only">Production websites and SaaS products</dt><dd class="stat-value"><span data-count="6">6</span><span class="suffix">+</span></dd><dd class="stat-label">Production websites &amp; SaaS products</dd></div>
+      <div class="stat spot reveal" style="--d:.06s"><dt class="sr-only">Monthly active users</dt><dd class="stat-value"><span data-count="1000">1,000</span><span class="suffix">+</span></dd><dd class="stat-label">Monthly active users on Nepal Tours</dd></div>
+      <div class="stat spot reveal" style="--d:.12s"><dt class="sr-only">REST API endpoints</dt><dd class="stat-value"><span data-count="15">15</span><span class="suffix">+</span></dd><dd class="stat-label">REST API endpoints designed &amp; shipped</dd></div>
+      <div class="stat spot reveal" style="--d:.18s"><dt class="sr-only">Performance improvement</dt><dd class="stat-value"><span data-count="35">35</span><span class="suffix">%</span></dd><dd class="stat-label">Faster load time (~4s → ~2.6s)</dd></div>
+      <div class="stat spot reveal" style="--d:.24s"><dt class="sr-only">Monthly booking leads</dt><dd class="stat-value"><span data-count="50">50</span><span class="suffix">+</span></dd><dd class="stat-label">Booking leads captured every month</dd></div>
+    </dl>
+  </div>
+</section>
+
+<!-- ================= ABOUT ================= -->
+<section class="section" id="about" aria-labelledby="about-title">
+  <div class="container about-layout">
+    <div class="about-aside">
+      <p class="eyebrow reveal"><span class="idx">01</span> About</p>
+      <h2 class="section-title reveal" id="about-title">Beyond code, I build <em>solutions.</em></h2>
+    </div>
+    <div>
+      <div class="about-body">
+        <p class="reveal">I'm a Full-Stack MERN Developer with hands-on experience building and maintaining real-world web applications across travel, automotive, and finance domains.</p>
+        <p class="reveal">My experience includes developing responsive frontend interfaces, RESTful APIs, secure authentication systems, database integrations, and admin dashboards.</p>
+        <p class="reveal">I enjoy taking projects from initial requirements to production deployment, focusing on performance, maintainability, and user experience.</p>
+      </div>
+
+      <dl class="facts reveal">
+        <div class="fact"><dt>Based in</dt><dd>Pune, Maharashtra, India</dd></div>
+        <div class="fact"><dt>Focus</dt><dd>MERN stack · REST APIs · Dashboards</dd></div>
+        <div class="fact"><dt>Domains</dt><dd>Travel · Automotive · Finance</dd></div>
+        <div class="fact"><dt>Availability</dt><dd>Full-time &amp; freelance</dd></div>
+      </dl>
+
+      <div class="edu reveal">
+        <h3><svg class="icon" aria-hidden="true"><use href="#i-graduation-cap"/></svg>Education</h3>
+        <div class="edu-item">
+          <h4>M.Sc. Computer Science</h4>
+          <p>Bharati Vidyapeeth YM College, Pune · 2024–2026</p>
+          <div class="edu-score"><b>9.28</b><span>CGPA / 10</span></div>
+        </div>
+        <div class="edu-item">
+          <h4>B.Sc. Computer Science</h4>
+          <p>Bharati Vidyapeeth YM College, Pune · 2021–2024</p>
+          <div class="edu-score"><b>8.76</b><span>CGPA / 10</span></div>
+        </div>
+      </div>
     </div>
   </div>
 </section>
 
-<!-- FOOTER -->
-<footer>
-  <div class="footer-logo">Pratik Walunj</div>
-  <ul class="footer-links">
-    <li><a href="#about">About</a></li>
-    <li><a href="#skills">Skills</a></li>
-    <li><a href="#experience">Experience</a></li>
-    <li><a href="#projects">Projects</a></li>
-    <li><a href="#contact">Contact</a></li>
-  </ul>
-  <div class="footer-socials">
-    <a class="social-link" href="https://github.com/pratik-walunj" target="_blank">⌨</a>
-    <a class="social-link" href="https://www.linkedin.com/in/pratik-walunj-1b3127306/" target="_blank">in</a>
-    <a class="social-link" href="mailto:pratikwalunj487@gmail.com">✉</a>
-    <a class="social-link" href="https://wa.me/918010214002" target="_blank">📱</a>
+<!-- ================= SKILLS ================= -->
+<section class="section" id="skills" aria-labelledby="skills-title">
+  <div class="container">
+    <div class="section-head">
+      <div>
+        <p class="eyebrow reveal"><span class="idx">02</span> Technical skills</p>
+        <h2 class="section-title reveal" id="skills-title">The tools I use to <em>ship.</em></h2>
+      </div>
+      <p class="section-lede reveal">Everything here has been used in a project that went live, from interface to database to deployment.</p>
+    </div>
+
+    <div class="skill-groups">
+      <div class="skill-group reveal">
+        <div class="skill-group-head"><span class="idx">A</span><div><h3>Frontend</h3><p>Interfaces &amp; state</p></div></div>
+        <ul class="chips">
+          <li class="chip"><svg aria-hidden="true"><use href="#si-react"/></svg>React.js</li>
+          <li class="chip"><svg aria-hidden="true"><use href="#si-nextdotjs"/></svg>Next.js</li>
+          <li class="chip"><svg aria-hidden="true"><use href="#si-javascript"/></svg>JavaScript ES6+</li>
+          <li class="chip"><svg aria-hidden="true"><use href="#si-html5"/></svg>HTML5</li>
+          <li class="chip"><svg aria-hidden="true"><use href="#si-css"/></svg>CSS3</li>
+          <li class="chip"><svg aria-hidden="true"><use href="#si-tailwindcss"/></svg>Tailwind CSS</li>
+          <li class="chip"><svg aria-hidden="true"><use href="#si-bootstrap"/></svg>Bootstrap</li>
+          <li class="chip"><svg aria-hidden="true"><use href="#si-react"/></svg>Context API</li>
+          <li class="chip"><svg aria-hidden="true"><use href="#i-monitor-smartphone"/></svg>Responsive Design</li>
+        </ul>
+      </div>
+      <div class="skill-group reveal">
+        <div class="skill-group-head"><span class="idx">B</span><div><h3>Backend</h3><p>APIs &amp; server logic</p></div></div>
+        <ul class="chips">
+          <li class="chip"><svg aria-hidden="true"><use href="#si-nodedotjs"/></svg>Node.js</li>
+          <li class="chip"><svg aria-hidden="true"><use href="#si-express"/></svg>Express.js</li>
+          <li class="chip"><svg aria-hidden="true"><use href="#si-python"/></svg>Python</li>
+          <li class="chip"><svg aria-hidden="true"><use href="#si-flask"/></svg>Flask</li>
+          <li class="chip"><svg aria-hidden="true"><use href="#i-server"/></svg>REST API Development</li>
+          <li class="chip"><svg aria-hidden="true"><use href="#i-code-xml"/></svg>API Integration</li>
+        </ul>
+      </div>
+      <div class="skill-group reveal">
+        <div class="skill-group-head"><span class="idx">C</span><div><h3>Databases</h3><p>Modelling &amp; queries</p></div></div>
+        <ul class="chips">
+          <li class="chip"><svg aria-hidden="true"><use href="#si-mongodb"/></svg>MongoDB</li>
+          <li class="chip"><svg aria-hidden="true"><use href="#si-postgresql"/></svg>PostgreSQL</li>
+          <li class="chip"><svg aria-hidden="true"><use href="#si-mysql"/></svg>MySQL</li>
+        </ul>
+      </div>
+      <div class="skill-group reveal">
+        <div class="skill-group-head"><span class="idx">D</span><div><h3>Tools &amp; Deployment</h3><p>Workflow &amp; hosting</p></div></div>
+        <ul class="chips">
+          <li class="chip"><svg aria-hidden="true"><use href="#si-git"/></svg>Git</li>
+          <li class="chip"><svg aria-hidden="true"><use href="#si-github"/></svg>GitHub</li>
+          <li class="chip"><svg aria-hidden="true"><use href="#si-postman"/></svg>Postman</li>
+          <li class="chip"><svg aria-hidden="true"><use href="#i-code-xml"/></svg>VS Code</li>
+          <li class="chip"><svg aria-hidden="true"><use href="#si-vercel"/></svg>Vercel</li>
+          <li class="chip"><svg aria-hidden="true"><use href="#si-render"/></svg>Render</li>
+          <li class="chip"><svg aria-hidden="true"><use href="#si-wordpress"/></svg>WordPress</li>
+          <li class="chip"><svg aria-hidden="true"><use href="#i-cloud"/></svg>AWS Basics</li>
+        </ul>
+      </div>
+      <div class="skill-group reveal">
+        <div class="skill-group-head"><span class="idx">E</span><div><h3>Practices</h3><p>Security, product &amp; quality</p></div></div>
+        <ul class="chips">
+          <li class="chip"><svg aria-hidden="true"><use href="#si-jsonwebtokens"/></svg>JWT Authentication</li>
+          <li class="chip"><svg aria-hidden="true"><use href="#i-shield-check"/></svg>Authorization</li>
+          <li class="chip"><svg aria-hidden="true"><use href="#i-layout-dashboard"/></svg>Admin Dashboards</li>
+          <li class="chip"><svg aria-hidden="true"><use href="#i-layers"/></svg>SaaS Development</li>
+          <li class="chip"><svg aria-hidden="true"><use href="#i-search-check"/></svg>SEO</li>
+          <li class="chip"><svg aria-hidden="true"><use href="#i-gauge"/></svg>Performance Optimization</li>
+        </ul>
+      </div>
+    </div>
   </div>
-  <div class="footer-copy">
-    © 2025 <span>Pratik Walunj</span>. Built with ❤️ in Pune, Maharashtra.
+</section>
+
+<!-- ================= EXPERIENCE ================= -->
+<section class="section" id="experience" aria-labelledby="experience-title">
+  <div class="container">
+    <div class="section-head">
+      <div>
+        <p class="eyebrow reveal"><span class="idx">03</span> Experience</p>
+        <h2 class="section-title reveal" id="experience-title">Real clients, <em>real users.</em></h2>
+      </div>
+      <p class="section-lede reveal">I've owned production work end to end: gathering requirements, building it, deploying it and supporting it afterwards.</p>
+    </div>
+
+    <ol class="timeline">
+      <li class="job reveal">
+        <div class="job-meta">
+          <span class="job-date"><span class="now" aria-hidden="true"></span>Jan 2026 — Present</span>
+          <span class="job-type">Current role</span>
+        </div>
+        <div>
+          <h3>Web Developer <span>at</span> <a href="https://nepaltourpackage.online/" target="_blank" rel="noopener">Nepal Tours and Travels</a></h3>
+          <ul class="job-list">
+            <li>Built and deployed a MERN stack travel platform serving <b>1,000+ monthly active users</b>.</li>
+            <li>Developed <b>15+ RESTful API endpoints</b> for tour packages, booking inquiries and JWT-based authentication.</li>
+            <li>Improved website performance by <b>35%</b> with image optimization, lazy loading and API response caching, cutting load time from ~4s to ~2.6s.</li>
+            <li>Developed an admin dashboard managing <b>20+ tour packages</b>, reducing package update time by <b>80%</b>.</li>
+            <li>Built an inquiry tracking system generating <b>50+ monthly booking leads</b> with automated email notifications.</li>
+          </ul>
+          <ul class="stack-line" aria-label="Technologies">
+            <li class="tag">React.js</li><li class="tag">Node.js</li><li class="tag">Express.js</li><li class="tag">MongoDB</li><li class="tag">JWT</li><li class="tag">REST API</li>
+          </ul>
+        </div>
+      </li>
+      <li class="job reveal">
+        <div class="job-meta">
+          <span class="job-date">Jan 2025 — Jun 2025</span>
+          <span class="job-type">Internship · 6 months</span>
+        </div>
+        <div>
+          <h3>Full Stack Web Developer Intern <span>at</span> Peackprosys Solution Pvt. Ltd.</h3>
+          <ul class="job-list">
+            <li>Independently delivered a responsive website, <a class="link-arrow" href="https://punebypune.com/" target="_blank" rel="noopener">punebypune.com</a>.</li>
+            <li>Developed dynamic backend modules and database integrations.</li>
+            <li>Managed <b>500+ content entries</b> through the database-driven content system.</li>
+            <li>Handled requirements, development and deployment end to end.</li>
+          </ul>
+          <ul class="stack-line" aria-label="Technologies">
+            <li class="tag">HTML</li><li class="tag">CSS</li><li class="tag">JavaScript</li><li class="tag">Bootstrap</li><li class="tag">PHP</li><li class="tag">MySQL</li><li class="tag">XAMPP</li>
+          </ul>
+        </div>
+      </li>
+    </ol>
+  </div>
+</section>
+
+<!-- ================= PROJECTS ================= -->
+<section class="section" id="projects" aria-labelledby="projects-title">
+  <div class="container">
+    <div class="section-head">
+      <div>
+        <p class="eyebrow reveal"><span class="idx">04</span> Selected work</p>
+        <h2 class="section-title reveal" id="projects-title">Products running <em>in production.</em></h2>
+      </div>
+      <p class="section-lede reveal">Live websites and SaaS products built for real businesses, each listed with what it does, the stack, and the part I built.</p>
+    </div>
+
+    <div class="projects">
+
+      <!-- 01 Nepal Tours -->
+      <article class="project" aria-labelledby="p1">
+        <a class="frame project-media tilt reveal" href="https://nepaltourpackage.online/" target="_blank" rel="noopener" aria-label="Open Nepal Tours and Travels live site">
+          <span class="frame-bar"><span class="frame-dots"><i></i><i></i><i></i></span><span class="frame-url">nepaltourpackage.online</span><svg class="icon" aria-hidden="true"><use href="#i-arrow-up-right"/></svg></span>
+          <span class="frame-shot"><img src="images/projects/nepal-tours-1200.webp" srcset="images/projects/nepal-tours-640.webp 640w, images/projects/nepal-tours-1200.webp 1200w" sizes="(min-width: 980px) 700px, 92vw" width="1200" height="750" loading="lazy" decoding="async" alt="Nepal Tours and Travels homepage with a destination search over a Himalayan temple photo"></span>
+        </a>
+        <div class="project-info reveal">
+          <div class="project-top"><span class="project-num">01</span><span class="project-cat">Travel platform · Full-stack</span><span class="pill pill-live">Live</span></div>
+          <h3 id="p1">Nepal Tours and Travels</h3>
+          <p class="project-desc">A MERN travel booking platform: tour packages, itineraries, booking inquiries and an admin dashboard the client runs on their own.</p>
+          <div class="metrics">
+            <div class="metric"><b>1,000+</b><span>monthly active users</span></div>
+            <div class="metric"><b>35%</b><span>faster, ~4s → ~2.6s</span></div>
+            <div class="metric"><b>50+</b><span>booking leads / month</span></div>
+          </div>
+          <ul class="features">
+            <li><svg class="icon" aria-hidden="true"><use href="#i-check"/></svg>Travel package management</li>
+            <li><svg class="icon" aria-hidden="true"><use href="#i-check"/></svg>Booking inquiry system</li>
+            <li><svg class="icon" aria-hidden="true"><use href="#i-check"/></svg>JWT user authentication</li>
+            <li><svg class="icon" aria-hidden="true"><use href="#i-check"/></svg>Admin dashboard</li>
+            <li><svg class="icon" aria-hidden="true"><use href="#i-check"/></svg>15+ REST API endpoints</li>
+            <li><svg class="icon" aria-hidden="true"><use href="#i-check"/></svg>Email notifications</li>
+          </ul>
+          <ul class="tech" aria-label="Technologies"><li class="tag">React</li><li class="tag">Node.js</li><li class="tag">Express</li><li class="tag">MongoDB</li><li class="tag">JWT</li></ul>
+          <details class="case">
+            <summary>Case study <svg class="icon" aria-hidden="true"><use href="#i-plus"/></svg></summary>
+            <div class="case-body">
+              <div><h4>Context</h4><p>A travel business selling India and Nepal tour packages needed a site and captures booking inquiries, and that its staff could update without a developer.</p></div>
+              <div><h4>What I built</h4><p>The full MERN stack: a React frontend, an Express REST API (15+ endpoints for packages, inquiries and JWT auth), MongoDB data models, an admin dashboard for 20+ packages, and inquiry tracking with automated email notifications.</p></div>
+              <div><h4>Outcome</h4><p>Image optimization, lazy loading and API response caching cut load time from ~4s to ~2.6s (35%). Package updates take 80% less time, and the site serves 1,000+ monthly users and brings in 50+ booking leads a month.</p></div>
+              <div><h4>My role</h4><p>Sole developer, from requirements and architecture through deployment and ongoing maintenance.</p></div>
+            </div>
+          </details>
+          <div class="project-actions">
+            <a class="btn btn-sm btn-primary" href="https://nepaltourpackage.online/" target="_blank" rel="noopener">Live site <svg class="icon icon-arrow" aria-hidden="true"><use href="#i-arrow-up-right"/></svg></a>
+            <a class="btn btn-sm btn-ghost" href="https://github.com/pratik-walunj/Nepaltoursandtravels" target="_blank" rel="noopener"><svg class="icon" aria-hidden="true"><use href="#i-github"/></svg> Source</a>
+          </div>
+        </div>
+      </article>
+
+      <!-- 02 MyTripSafar CRM -->
+      <article class="project" aria-labelledby="p2">
+        <a class="frame project-media tilt reveal" href="https://mytripsafar.com/" target="_blank" rel="noopener" aria-label="Open MyTripSafar Travel CRM live site">
+          <span class="frame-bar"><span class="frame-dots"><i></i><i></i><i></i></span><span class="frame-url">mytripsafar.com</span><svg class="icon" aria-hidden="true"><use href="#i-arrow-up-right"/></svg></span>
+          <span class="frame-shot"><img src="images/projects/mytripsafar-crm-1200.webp" srcset="images/projects/mytripsafar-crm-640.webp 640w, images/projects/mytripsafar-crm-1200.webp 1200w" sizes="(min-width: 980px) 700px, 92vw" width="1200" height="750" loading="lazy" decoding="async" alt="Travel CRM landing page: 'Run your travel business smarter' beside a dashboard preview"></span>
+        </a>
+        <div class="project-info reveal">
+          <div class="project-top"><span class="project-num">02</span><span class="project-cat">SaaS · Travel CRM</span><span class="pill pill-wip">In active development</span></div>
+          <h3 id="p2">Travels CRM — MyTripSafar</h3>
+          <p class="project-desc">A SaaS CRM for travel agencies and tour operators that handles enquiries, customers, quotations, bookings and vendors in one workspace. I build the React frontend and connect it to the backend APIs.</p>
+          <p class="features-label">Delivered so far</p>
+          <ul class="features">
+            <li><svg class="icon" aria-hidden="true"><use href="#i-check"/></svg>Responsive React.js frontend</li>
+            <li><svg class="icon" aria-hidden="true"><use href="#i-check"/></svg>REST API integration</li>
+            <li><svg class="icon" aria-hidden="true"><use href="#i-check"/></svg>Authentication flows</li>
+            <li><svg class="icon" aria-hidden="true"><use href="#i-check"/></svg>Data flow &amp; error states</li>
+          </ul>
+          <p class="features-label">Still in progress</p>
+          <ul class="features is-pending">
+            <li><svg class="icon" aria-hidden="true"><use href="#i-loader-circle"/></svg>CRM modules after Phase 1</li>
+            <li><svg class="icon" aria-hidden="true"><use href="#i-loader-circle"/></svg>Product is pre-general release</li>
+          </ul>
+          <ul class="tech" aria-label="Technologies"><li class="tag">React 19</li><li class="tag">Vite</li><li class="tag">Tailwind CSS</li><li class="tag">REST APIs</li><li class="tag">Node.js</li></ul>
+          <details class="case">
+            <summary>Case study <svg class="icon" aria-hidden="true"><use href="#i-plus"/></svg></summary>
+            <div class="case-body">
+              <div><h4>Context</h4><p>Travel businesses often run enquiries, quotations and bookings out of spreadsheets and chat apps. MyTripSafar puts that work into a browser-based CRM.</p></div>
+              <div><h4>What I build</h4><p>The responsive React.js frontend across CRM modules, wired to the backend REST APIs. That covers data flow, authentication and error states, using a Vite and Tailwind CSS setup.</p></div>
+              <div><h4>Status</h4><p>Phase 1 is public and work is ongoing (2026 – present). I work on the frontend as part of a team; the backend is built separately.</p></div>
+            </div>
+          </details>
+          <div class="project-actions">
+            <a class="btn btn-sm btn-primary" href="https://mytripsafar.com/" target="_blank" rel="noopener">Live site <svg class="icon icon-arrow" aria-hidden="true"><use href="#i-arrow-up-right"/></svg></a>
+            <a class="btn btn-sm btn-ghost" href="https://github.com/pratik-walunj/travelcrmfrontend" target="_blank" rel="noopener"><svg class="icon" aria-hidden="true"><use href="#i-github"/></svg> Frontend (team repo)</a>
+          </div>
+        </div>
+      </article>
+
+      <!-- 03 RWAKKA -->
+      <article class="project" aria-labelledby="p3">
+        <a class="frame project-media tilt reveal" href="https://rwakka.com/" target="_blank" rel="noopener" aria-label="Open RWAKKA live site">
+          <span class="frame-bar"><span class="frame-dots"><i></i><i></i><i></i></span><span class="frame-url">rwakka.com</span><svg class="icon" aria-hidden="true"><use href="#i-arrow-up-right"/></svg></span>
+          <span class="frame-shot"><img src="images/projects/rwakka-1200.webp" srcset="images/projects/rwakka-640.webp 640w, images/projects/rwakka-1200.webp 1200w" sizes="(min-width: 980px) 700px, 92vw" width="1200" height="750" loading="lazy" decoding="async" alt="RWAKKA homepage with the headline 'Mutual fund investments, planned around your goals' over a family photo"></span>
+        </a>
+        <div class="project-info reveal">
+          <div class="project-top"><span class="project-num">03</span><span class="project-cat">Finance · Freelance</span><span class="pill pill-live">Live</span></div>
+          <h3 id="p3">RWAKKA</h3>
+          <p class="project-desc">A website for a Pune-based, AMFI-registered mutual fund distributor. It explains their SIP, retirement, tax-saving and portfolio-review services, and turns visitors into consultation bookings.</p>
+          <ul class="features">
+            <li><svg class="icon" aria-hidden="true"><use href="#i-check"/></svg>Service pages for each offering</li>
+            <li><svg class="icon" aria-hidden="true"><use href="#i-check"/></svg>SIP &amp; retirement calculators</li>
+            <li><svg class="icon" aria-hidden="true"><use href="#i-check"/></svg>Consultation booking &amp; WhatsApp</li>
+            <li><svg class="icon" aria-hidden="true"><use href="#i-check"/></svg>Investor portal &amp; account links</li>
+            <li><svg class="icon" aria-hidden="true"><use href="#i-check"/></svg>Gallery, reviews &amp; FAQs</li>
+            <li><svg class="icon" aria-hidden="true"><use href="#i-check"/></svg>SEO metadata &amp; social sharing</li>
+          </ul>
+          <ul class="tech" aria-label="Technologies"><li class="tag">Next.js</li><li class="tag">React</li><li class="tag">Tailwind CSS</li><li class="tag">SEO</li></ul>
+          <div class="project-actions">
+            <a class="btn btn-sm btn-primary" href="https://rwakka.com/" target="_blank" rel="noopener">Live site <svg class="icon icon-arrow" aria-hidden="true"><use href="#i-arrow-up-right"/></svg></a>
+          </div>
+        </div>
+      </article>
+
+      <!-- 04 Wedding Car Rental -->
+      <article class="project" aria-labelledby="p4">
+        <a class="frame project-media tilt reveal" href="https://wedding-car-client.vercel.app/" target="_blank" rel="noopener" aria-label="Open Wedding Car Rental live site">
+          <span class="frame-bar"><span class="frame-dots"><i></i><i></i><i></i></span><span class="frame-url">wedding-car-client.vercel.app</span><svg class="icon" aria-hidden="true"><use href="#i-arrow-up-right"/></svg></span>
+          <span class="frame-shot"><img src="images/projects/wedding-car-1200.webp" srcset="images/projects/wedding-car-640.webp 640w, images/projects/wedding-car-1200.webp 1200w" sizes="(min-width: 980px) 700px, 92vw" width="1200" height="750" loading="lazy" decoding="async" alt="Wedding Car Rental homepage: 'Arrive in Royal Style' over a flower-decorated car"></span>
+        </a>
+        <div class="project-info reveal">
+          <div class="project-top"><span class="project-num">04</span><span class="project-cat">Booking system · Full-stack</span><span class="pill pill-live">Live</span></div>
+          <h3 id="p4">Wedding Car Rental</h3>
+          <p class="project-desc">A full-stack booking platform for luxury and vintage wedding cars, with customer inquiries, availability management and an admin dashboard for tracking booking status.</p>
+          <ul class="features">
+            <li><svg class="icon" aria-hidden="true"><use href="#i-check"/></svg>Vehicle booking system</li>
+            <li><svg class="icon" aria-hidden="true"><use href="#i-check"/></svg>Customer inquiries</li>
+            <li><svg class="icon" aria-hidden="true"><use href="#i-check"/></svg>Availability management</li>
+            <li><svg class="icon" aria-hidden="true"><use href="#i-check"/></svg>Admin dashboard</li>
+            <li><svg class="icon" aria-hidden="true"><use href="#i-check"/></svg>Full CRUD operations</li>
+            <li><svg class="icon" aria-hidden="true"><use href="#i-check"/></svg>JWT authentication</li>
+          </ul>
+          <ul class="tech" aria-label="Technologies"><li class="tag">React</li><li class="tag">Node.js</li><li class="tag">Express</li><li class="tag">MongoDB</li><li class="tag">JWT</li></ul>
+          <div class="project-actions">
+            <a class="btn btn-sm btn-primary" href="https://wedding-car-client.vercel.app/" target="_blank" rel="noopener">Live site <svg class="icon icon-arrow" aria-hidden="true"><use href="#i-arrow-up-right"/></svg></a>
+            <a class="btn btn-sm btn-ghost" href="https://github.com/pratik-walunj/Luxury-Wedding-Car" target="_blank" rel="noopener"><svg class="icon" aria-hidden="true"><use href="#i-github"/></svg> Source</a>
+          </div>
+        </div>
+      </article>
+
+      <!-- 05 Arthviva -->
+      <article class="project" aria-labelledby="p5">
+        <a class="frame project-media tilt reveal" href="https://arthviva.com/" target="_blank" rel="noopener" aria-label="Open Arthviva live site">
+          <span class="frame-bar"><span class="frame-dots"><i></i><i></i><i></i></span><span class="frame-url">arthviva.com</span><svg class="icon" aria-hidden="true"><use href="#i-arrow-up-right"/></svg></span>
+          <span class="frame-shot"><img src="images/projects/arthviva-1200.webp" srcset="images/projects/arthviva-640.webp 640w, images/projects/arthviva-1200.webp 1200w" sizes="(min-width: 980px) 700px, 92vw" width="1200" height="750" loading="lazy" decoding="async" alt="Arthviva homepage with the headline 'Fulfill Dreams' and calls to explore financial services"></span>
+        </a>
+        <div class="project-info reveal">
+          <div class="project-top"><span class="project-num">05</span><span class="project-cat">Finance · Frontend</span><span class="pill pill-live">Live</span></div>
+          <h3 id="p5">Arthviva</h3>
+          <p class="project-desc">A financial and business services platform that I designed and deployed on my own, built mobile-first from reusable React components.</p>
+          <ul class="features">
+            <li><svg class="icon" aria-hidden="true"><use href="#i-check"/></svg>Reusable UI component system</li>
+            <li><svg class="icon" aria-hidden="true"><use href="#i-check"/></svg>Mobile-first responsive design</li>
+            <li><svg class="icon" aria-hidden="true"><use href="#i-check"/></svg>REST API integrations</li>
+            <li><svg class="icon" aria-hidden="true"><use href="#i-check"/></svg>Performance optimization</li>
+          </ul>
+          <ul class="tech" aria-label="Technologies"><li class="tag">React</li><li class="tag">Tailwind CSS</li><li class="tag">REST API</li></ul>
+          <div class="project-actions">
+            <a class="btn btn-sm btn-primary" href="https://arthviva.com/" target="_blank" rel="noopener">Live site <svg class="icon icon-arrow" aria-hidden="true"><use href="#i-arrow-up-right"/></svg></a>
+            <a class="btn btn-sm btn-ghost" href="https://github.com/pratik-walunj/arthviva" target="_blank" rel="noopener"><svg class="icon" aria-hidden="true"><use href="#i-github"/></svg> Source</a>
+          </div>
+        </div>
+      </article>
+
+      <!-- 06 Car Service Gurgaon -->
+      <article class="project" aria-labelledby="p6">
+        <a class="frame project-media tilt reveal" href="https://carservicegurgaon.in/" target="_blank" rel="noopener" aria-label="Open Car Service Gurgaon live site">
+          <span class="frame-bar"><span class="frame-dots"><i></i><i></i><i></i></span><span class="frame-url">carservicegurgaon.in</span><svg class="icon" aria-hidden="true"><use href="#i-arrow-up-right"/></svg></span>
+          <span class="frame-shot"><img src="images/projects/car-service-gurgaon-1200.webp" srcset="images/projects/car-service-gurgaon-640.webp 640w, images/projects/car-service-gurgaon-1200.webp 1200w" sizes="(min-width: 980px) 700px, 92vw" width="1200" height="750" loading="lazy" decoding="async" alt="Car Service Gurgaon homepage: a mechanic working on an engine under the headline 'Experience Pure Power'"></span>
+        </a>
+        <div class="project-info reveal">
+          <div class="project-top"><span class="project-num">06</span><span class="project-cat">Automotive · Local business</span><span class="pill pill-live">Live</span></div>
+          <h3 id="p6">Car Service Gurgaon</h3>
+          <p class="project-desc">A service booking website for an automotive workshop. It is built mobile-first, since most visitors find it through local search on a phone.</p>
+          <ul class="features">
+            <li><svg class="icon" aria-hidden="true"><use href="#i-check"/></svg>Service listings</li>
+            <li><svg class="icon" aria-hidden="true"><use href="#i-check"/></svg>Booking inquiry form</li>
+            <li><svg class="icon" aria-hidden="true"><use href="#i-check"/></svg>Mobile-first design</li>
+            <li><svg class="icon" aria-hidden="true"><use href="#i-check"/></svg>Local SEO</li>
+          </ul>
+          <ul class="tech" aria-label="Technologies"><li class="tag">React</li><li class="tag">Tailwind CSS</li><li class="tag">Local SEO</li></ul>
+          <div class="project-actions">
+            <a class="btn btn-sm btn-primary" href="https://carservicegurgaon.in/" target="_blank" rel="noopener">Live site <svg class="icon icon-arrow" aria-hidden="true"><use href="#i-arrow-up-right"/></svg></a>
+            <a class="btn btn-sm btn-ghost" href="https://github.com/pratik-walunj/Autoshop" target="_blank" rel="noopener"><svg class="icon" aria-hidden="true"><use href="#i-github"/></svg> Source (team repo)</a>
+          </div>
+        </div>
+      </article>
+
+    </div>
+
+    <div class="more-work">
+      <h3 class="reveal">Also built</h3>
+      <div class="mini-project reveal">
+        <div class="thumb"><img src="images/projects/smart-task-manager-640.webp" width="640" height="400" loading="lazy" decoding="async" alt="Smart Task Manager dashboard with a task list and suggestion panel"></div>
+        <div>
+          <h4>Smart Task Manager</h4>
+          <p>A Flask productivity app with authentication, task analytics, smart task suggestions, streak tracking and a responsive dashboard.</p>
+          <ul class="tech" aria-label="Technologies"><li class="tag">Python</li><li class="tag">Flask</li><li class="tag">SQLAlchemy</li><li class="tag">SQLite</li><li class="tag">Chart.js</li></ul>
+        </div>
+        <div class="project-actions">
+          <a class="btn btn-sm btn-ghost" href="https://smart-task-manager-1-0q0c.onrender.com/" target="_blank" rel="noopener">Demo <svg class="icon icon-arrow" aria-hidden="true"><use href="#i-arrow-up-right"/></svg></a>
+          <a class="btn btn-sm btn-ghost" href="https://github.com/pratik-walunj/smart-task-manager" target="_blank" rel="noopener"><svg class="icon" aria-hidden="true"><use href="#i-github"/></svg> Source</a>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ================= GITHUB ================= -->
+<section class="section" id="github" aria-labelledby="github-title">
+  <div class="container">
+    <div class="section-head">
+      <div>
+        <p class="eyebrow reveal"><span class="idx">05</span> GitHub</p>
+        <h2 class="section-title reveal" id="github-title">Building <em>in public.</em></h2>
+      </div>
+      <p class="section-lede reveal">Live numbers from GitHub's public API, cached in your browser for a few hours. Client work in private repositories isn't counted.</p>
+    </div>
+
+    <div class="gh-layout reveal" id="ghRoot">
+      <div class="gh-stats">
+        <div class="gh-cell"><b data-gh="repos">—</b><span>Public repositories</span></div>
+        <div class="gh-cell"><b data-gh="contribs">—</b><span>Contributions, last 12 months</span></div>
+        <div class="gh-cell"><b data-gh="stars">—</b><span>Stars across repositories</span></div>
+        <div class="gh-cell"><b data-gh="toplang">—</b><span>Most-used primary language</span></div>
+      </div>
+
+      <div class="gh-split">
+        <div class="gh-cell">
+          <div class="gh-label"><span>Contribution activity</span><a class="link-arrow" href="https://github.com/pratik-walunj" target="_blank" rel="noopener">@pratik-walunj</a></div>
+          <div class="contrib" id="contrib" tabindex="0" aria-label="Contribution graph for the last 12 months"><div class="contrib-grid" id="contribGrid"></div></div>
+          <div class="contrib-foot">
+            <span class="contrib-note" id="contribNote">Loading activity…</span>
+            <span class="contrib-legend" aria-hidden="true">Less <i></i><i></i><i></i><i></i><i></i> More</span>
+          </div>
+        </div>
+        <div class="gh-cell">
+          <div class="gh-label"><span>Languages</span><span id="langNote">by repository</span></div>
+          <div class="lang-list" id="langList"><p class="contrib-note">Loading languages…</p></div>
+        </div>
+      </div>
+
+      <div class="repo-grid" id="repoGrid">
+        <a class="gh-cell repo spot" data-repo="Nepaltoursandtravels" href="https://github.com/pratik-walunj/Nepaltoursandtravels" target="_blank" rel="noopener">
+          <span class="repo-name">Nepaltoursandtravels<svg class="icon" aria-hidden="true"><use href="#i-arrow-up-right"/></svg></span>
+          <p>MERN travel platform: packages, inquiries, JWT auth and admin dashboard.</p>
+          <span class="repo-meta"><span><i class="lang-dot"></i><em data-f="lang">JavaScript</em></span><span><svg class="icon" aria-hidden="true"><use href="#i-star"/></svg><em data-f="stars">—</em></span><span data-f="updated"></span></span>
+        </a>
+        <a class="gh-cell repo spot" data-repo="Luxury-Wedding-Car" href="https://github.com/pratik-walunj/Luxury-Wedding-Car" target="_blank" rel="noopener">
+          <span class="repo-name">Luxury-Wedding-Car<svg class="icon" aria-hidden="true"><use href="#i-arrow-up-right"/></svg></span>
+          <p>Full-stack wedding car booking system with availability and admin CRUD.</p>
+          <span class="repo-meta"><span><i class="lang-dot"></i><em data-f="lang">JavaScript</em></span><span><svg class="icon" aria-hidden="true"><use href="#i-star"/></svg><em data-f="stars">—</em></span><span data-f="updated"></span></span>
+        </a>
+        <a class="gh-cell repo spot" data-repo="arthviva" href="https://github.com/pratik-walunj/arthviva" target="_blank" rel="noopener">
+          <span class="repo-name">arthviva<svg class="icon" aria-hidden="true"><use href="#i-arrow-up-right"/></svg></span>
+          <p>React and Tailwind finance platform built from reusable components.</p>
+          <span class="repo-meta"><span><i class="lang-dot"></i><em data-f="lang">JavaScript</em></span><span><svg class="icon" aria-hidden="true"><use href="#i-star"/></svg><em data-f="stars">—</em></span><span data-f="updated"></span></span>
+        </a>
+        <a class="gh-cell repo spot" data-repo="smart-task-manager" href="https://github.com/pratik-walunj/smart-task-manager" target="_blank" rel="noopener">
+          <span class="repo-name">smart-task-manager<svg class="icon" aria-hidden="true"><use href="#i-arrow-up-right"/></svg></span>
+          <p>Flask productivity app with analytics, streaks and task suggestions.</p>
+          <span class="repo-meta"><span><i class="lang-dot"></i><em data-f="lang">HTML</em></span><span><svg class="icon" aria-hidden="true"><use href="#i-star"/></svg><em data-f="stars">—</em></span><span data-f="updated"></span></span>
+        </a>
+        <a class="gh-cell repo spot" data-repo="farm-worker-health-risk-prediction" href="https://github.com/pratik-walunj/farm-worker-health-risk-prediction" target="_blank" rel="noopener">
+          <span class="repo-name">farm-worker-health-risk…<svg class="icon" aria-hidden="true"><use href="#i-arrow-up-right"/></svg></span>
+          <p>Machine-learning health risk prediction for farm workers, with a Streamlit UI.</p>
+          <span class="repo-meta"><span><i class="lang-dot"></i><em data-f="lang">Python</em></span><span><svg class="icon" aria-hidden="true"><use href="#i-star"/></svg><em data-f="stars">—</em></span><span data-f="updated"></span></span>
+        </a>
+        <a class="gh-cell repo spot" data-repo="Pune-by-pune" href="https://github.com/pratik-walunj/Pune-by-pune" target="_blank" rel="noopener">
+          <span class="repo-name">Pune-by-pune<svg class="icon" aria-hidden="true"><use href="#i-arrow-up-right"/></svg></span>
+          <p>PHP and MySQL community platform with 500+ content entries.</p>
+          <span class="repo-meta"><span><i class="lang-dot"></i><em data-f="lang">PHP</em></span><span><svg class="icon" aria-hidden="true"><use href="#i-star"/></svg><em data-f="stars">—</em></span><span data-f="updated"></span></span>
+        </a>
+      </div>
+
+      <div class="gh-cell gh-foot">
+        <p id="ghStatus">Fetching live data from GitHub…</p>
+        <a class="btn btn-sm btn-ghost" href="https://github.com/pratik-walunj" target="_blank" rel="noopener"><svg class="icon" aria-hidden="true"><use href="#i-github"/></svg> View GitHub profile</a>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ================= SERVICES ================= -->
+<section class="section" id="services" aria-labelledby="services-title">
+  <div class="container">
+    <div class="section-head">
+      <div>
+        <p class="eyebrow reveal"><span class="idx">06</span> Freelance services</p>
+        <h2 class="section-title reveal" id="services-title">How I can help <em>your business.</em></h2>
+      </div>
+      <p class="section-lede reveal">I take on a small number of freelance projects. Each one gets clear communication, clean code and a proper handover.</p>
+    </div>
+
+    <div class="services">
+      <article class="service spot reveal">
+        <div class="service-head"><svg class="icon" aria-hidden="true"><use href="#i-layers"/></svg><span class="idx">01</span></div>
+        <h3>Full-Stack Web Development</h3>
+        <p>Complete web applications, from database schema to deployed interface.</p>
+        <ul><li><svg class="icon" aria-hidden="true"><use href="#i-check"/></svg>MERN application, end to end</li><li><svg class="icon" aria-hidden="true"><use href="#i-check"/></svg>Authentication &amp; user roles</li><li><svg class="icon" aria-hidden="true"><use href="#i-check"/></svg>Deployment &amp; handover</li></ul>
+        <p class="service-stack">React · Node.js · Express · MongoDB</p>
+        <a class="link-arrow" href="#contact" data-subject="Full-Stack Web Development">Discuss a project <svg class="icon" aria-hidden="true"><use href="#i-arrow-up-right"/></svg></a>
+      </article>
+      <article class="service spot reveal" style="--d:.06s">
+        <div class="service-head"><svg class="icon" aria-hidden="true"><use href="#si-react"/></svg><span class="idx">02</span></div>
+        <h3>React.js Frontend Development</h3>
+        <p>Fast, responsive interfaces built from reusable components and connected to your APIs.</p>
+        <ul><li><svg class="icon" aria-hidden="true"><use href="#i-check"/></svg>Component-based UI</li><li><svg class="icon" aria-hidden="true"><use href="#i-check"/></svg>Mobile-first responsive layouts</li><li><svg class="icon" aria-hidden="true"><use href="#i-check"/></svg>API integration &amp; state</li></ul>
+        <p class="service-stack">React · Next.js · Tailwind CSS</p>
+        <a class="link-arrow" href="#contact" data-subject="React.js Frontend Development">Discuss a project <svg class="icon" aria-hidden="true"><use href="#i-arrow-up-right"/></svg></a>
+      </article>
+      <article class="service spot reveal" style="--d:.12s">
+        <div class="service-head"><svg class="icon" aria-hidden="true"><use href="#i-server"/></svg><span class="idx">03</span></div>
+        <h3>Backend API Development</h3>
+        <p>Secure, well-structured REST APIs for your web or mobile product.</p>
+        <ul><li><svg class="icon" aria-hidden="true"><use href="#i-check"/></svg>RESTful endpoints &amp; validation</li><li><svg class="icon" aria-hidden="true"><use href="#i-check"/></svg>JWT authentication</li><li><svg class="icon" aria-hidden="true"><use href="#i-check"/></svg>Database design &amp; integration</li></ul>
+        <p class="service-stack">Node.js · Express · MongoDB · PostgreSQL</p>
+        <a class="link-arrow" href="#contact" data-subject="Backend API Development">Discuss a project <svg class="icon" aria-hidden="true"><use href="#i-arrow-up-right"/></svg></a>
+      </article>
+      <article class="service spot reveal">
+        <div class="service-head"><svg class="icon" aria-hidden="true"><use href="#i-layout-dashboard"/></svg><span class="idx">04</span></div>
+        <h3>Admin Dashboard Development</h3>
+        <p>Dashboards that let your team manage content, bookings and leads without a developer.</p>
+        <ul><li><svg class="icon" aria-hidden="true"><use href="#i-check"/></svg>CRUD management screens</li><li><svg class="icon" aria-hidden="true"><use href="#i-check"/></svg>Inquiry &amp; lead tracking</li><li><svg class="icon" aria-hidden="true"><use href="#i-check"/></svg>Role-based access</li></ul>
+        <p class="service-stack">React · Express · MongoDB · JWT</p>
+        <a class="link-arrow" href="#contact" data-subject="Admin Dashboard Development">Discuss a project <svg class="icon" aria-hidden="true"><use href="#i-arrow-up-right"/></svg></a>
+      </article>
+      <article class="service spot reveal" style="--d:.06s">
+        <div class="service-head"><svg class="icon" aria-hidden="true"><use href="#i-briefcase"/></svg><span class="idx">05</span></div>
+        <h3>Business Website Development</h3>
+        <p>Credible, mobile-first websites that turn local search traffic into inquiries.</p>
+        <ul><li><svg class="icon" aria-hidden="true"><use href="#i-check"/></svg>Service &amp; product pages</li><li><svg class="icon" aria-hidden="true"><use href="#i-check"/></svg>Inquiry / booking forms</li><li><svg class="icon" aria-hidden="true"><use href="#i-check"/></svg>On-page &amp; local SEO</li></ul>
+        <p class="service-stack">React · Tailwind CSS · WordPress</p>
+        <a class="link-arrow" href="#contact" data-subject="Business Website Development">Discuss a project <svg class="icon" aria-hidden="true"><use href="#i-arrow-up-right"/></svg></a>
+      </article>
+      <article class="service spot reveal" style="--d:.12s">
+        <div class="service-head"><svg class="icon" aria-hidden="true"><use href="#i-gauge"/></svg><span class="idx">06</span></div>
+        <h3>Website Maintenance &amp; Optimization</h3>
+        <p>Speed fixes, bug fixes and new features for a site that's already live.</p>
+        <ul><li><svg class="icon" aria-hidden="true"><use href="#i-check"/></svg>Performance &amp; Core Web Vitals</li><li><svg class="icon" aria-hidden="true"><use href="#i-check"/></svg>Image &amp; asset optimization</li><li><svg class="icon" aria-hidden="true"><use href="#i-check"/></svg>Bug fixes &amp; feature updates</li></ul>
+        <p class="service-stack">Lighthouse · Caching · Lazy loading</p>
+        <a class="link-arrow" href="#contact" data-subject="Website Maintenance &amp; Optimization">Discuss a project <svg class="icon" aria-hidden="true"><use href="#i-arrow-up-right"/></svg></a>
+      </article>
+    </div>
+  </div>
+</section>
+
+<!-- ================= CONTACT ================= -->
+<section class="section contact" id="contact" aria-labelledby="contact-title">
+  <div class="container">
+    <p class="eyebrow reveal"><span class="idx">07</span> Contact</p>
+    <h2 class="contact-title reveal" id="contact-title">Have an idea? Let's build something <em>great.</em></h2>
+
+    <div class="contact-layout">
+      <div class="reveal">
+        <p class="contact-lede">Hiring for a full-stack or React role, or need a product built? Send a message and I'll get back to you as soon as I can.</p>
+        <ul class="channels">
+          <li><a class="channel" href="mailto:pratikwalunj487@gmail.com"><span class="channel-icon"><svg class="icon" aria-hidden="true"><use href="#i-mail"/></svg></span><span><small>Email</small><span>pratikwalunj487@gmail.com</span></span><svg class="icon" aria-hidden="true"><use href="#i-arrow-up-right"/></svg></a></li>
+          <li><a class="channel" href="tel:+918010214002"><span class="channel-icon"><svg class="icon" aria-hidden="true"><use href="#i-phone"/></svg></span><span><small>Phone</small><span>+91 80102 14002</span></span><svg class="icon" aria-hidden="true"><use href="#i-arrow-up-right"/></svg></a></li>
+          <li><a class="channel" href="https://wa.me/918010214002?text=Hi%20Pratik%2C%20I%20found%20your%20portfolio%20and%20would%20like%20to%20talk." target="_blank" rel="noopener"><span class="channel-icon"><svg class="icon" aria-hidden="true"><use href="#i-message-circle"/></svg></span><span><small>WhatsApp</small><span>Chat on WhatsApp</span></span><svg class="icon" aria-hidden="true"><use href="#i-arrow-up-right"/></svg></a></li>
+          <li><a class="channel" href="https://www.linkedin.com/in/pratik-walunj-1b3127306/" target="_blank" rel="noopener"><span class="channel-icon"><svg class="icon" aria-hidden="true"><use href="#i-linkedin"/></svg></span><span><small>LinkedIn</small><span>in/pratik-walunj</span></span><svg class="icon" aria-hidden="true"><use href="#i-arrow-up-right"/></svg></a></li>
+          <li><a class="channel" href="https://github.com/pratik-walunj" target="_blank" rel="noopener"><span class="channel-icon"><svg class="icon" aria-hidden="true"><use href="#i-github"/></svg></span><span><small>GitHub</small><span>github.com/pratik-walunj</span></span><svg class="icon" aria-hidden="true"><use href="#i-arrow-up-right"/></svg></a></li>
+        </ul>
+      </div>
+
+      <form class="form spot reveal" id="contactForm" action="https://api.web3forms.com/submit" method="POST" novalidate>
+        <!-- Web3Forms access keys are public by design: they can only deliver mail to the inbox they were created for. -->
+        <input type="hidden" name="access_key" value="d3667cb5-db66-4041-b467-d0737b7dce43">
+        <input type="hidden" name="from_name" value="Pratik Walunj Portfolio">
+        <input type="hidden" name="subject" value="New message from your portfolio">
+        <input type="checkbox" name="botcheck" class="hp" tabindex="-1" autocomplete="off" aria-hidden="true">
+
+        <div class="form-row">
+          <div class="field">
+            <label for="f-name">Full name <span aria-hidden="true">*</span></label>
+            <input id="f-name" name="name" type="text" autocomplete="name" placeholder="Your name" required minlength="2" maxlength="80" aria-describedby="e-name">
+            <span class="field-error" id="e-name" aria-live="polite"></span>
+          </div>
+          <div class="field">
+            <label for="f-email">Email <span aria-hidden="true">*</span></label>
+            <input id="f-email" name="email" type="email" autocomplete="email" placeholder="you@company.com" required maxlength="120" aria-describedby="e-email">
+            <span class="field-error" id="e-email" aria-live="polite"></span>
+          </div>
+        </div>
+        <div class="field">
+          <label for="f-subject">Subject <span aria-hidden="true">*</span></label>
+          <input id="f-subject" name="topic" type="text" placeholder="Job opportunity / Project inquiry" required minlength="3" maxlength="120" aria-describedby="e-subject">
+          <span class="field-error" id="e-subject" aria-live="polite"></span>
+        </div>
+        <div class="field">
+          <label for="f-message">Message <span aria-hidden="true">*</span></label>
+          <textarea id="f-message" name="message" placeholder="Tell me about the role or project: scope, timeline, budget…" required minlength="20" maxlength="4000" aria-describedby="e-message"></textarea>
+          <span class="field-error" id="e-message" aria-live="polite"></span>
+        </div>
+        <div class="form-foot">
+          <p>Your details are used only to reply to you.</p>
+          <button class="btn btn-primary" type="submit" id="submitBtn">
+            <span class="btn-label">Send message</span>
+            <svg class="icon icon-arrow" aria-hidden="true"><use href="#i-send"/></svg>
+          </button>
+        </div>
+        <div class="form-status" id="formStatus" role="status" aria-live="polite"></div>
+      </form>
+    </div>
+  </div>
+</section>
+
+</main>
+
+<!-- ================= FOOTER ================= -->
+<footer class="footer">
+  <div class="container">
+    <div class="footer-top">
+      <div class="footer-brand">
+        <a class="logo" href="#home"><span class="logo-mark" aria-hidden="true">PW</span><span class="logo-text">Pratik Walunj <span>/ Developer</span></span></a>
+        <p>Full-Stack MERN Developer in Pune, India, building production web applications for startups, businesses and product teams.</p>
+      </div>
+      <div>
+        <h4>Navigate</h4>
+        <ul>
+          <li><a href="#about">About</a></li>
+          <li><a href="#experience">Experience</a></li>
+          <li><a href="#projects">Projects</a></li>
+          <li><a href="#services">Services</a></li>
+          <li><a href="#contact">Contact</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>Elsewhere</h4>
+        <ul>
+          <li><a href="https://github.com/pratik-walunj" target="_blank" rel="noopener">GitHub</a></li>
+          <li><a href="https://www.linkedin.com/in/pratik-walunj-1b3127306/" target="_blank" rel="noopener">LinkedIn</a></li>
+          <li><a href="https://wa.me/918010214002" target="_blank" rel="noopener">WhatsApp</a></li>
+          <li><a href="assets/Pratik_Resume.pdf" download="Pratik-Walunj-Resume.pdf">Resume (PDF)</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="footer-mark" aria-hidden="true">Pratik Walunj</div>
+    <div class="footer-bottom">
+      <span>© <span id="year">2026</span> Pratik Walunj</span>
+      <span>Designed &amp; built in Pune, India</span>
+    </div>
   </div>
 </footer>
 
-<script>
-// ---- LOADER ----
-window.addEventListener('load', () => {
-  setTimeout(() => {
-    document.getElementById('loader').classList.add('hidden');
-  }, 1800);
-});
+<button class="to-top" id="toTop" type="button" aria-label="Back to top">
+  <svg class="icon" aria-hidden="true"><use href="#i-arrow-up"/></svg>
+</button>
 
-// ---- NAVBAR ----
-const navbar = document.getElementById('navbar');
-window.addEventListener('scroll', () => {
-  if (window.scrollY > 60) navbar.classList.add('scrolled');
-  else navbar.classList.remove('scrolled');
-  const backTop = document.getElementById('back-top');
-  if (window.scrollY > 400) backTop.classList.add('visible');
-  else backTop.classList.remove('visible');
-});
-
-function toggleMenu() {
-  document.getElementById('navLinks').classList.toggle('open');
-}
-
-// ---- ACTIVE NAV ----
-const sections = document.querySelectorAll('section[id]');
-const navLinks = document.querySelectorAll('.nav-links a');
-window.addEventListener('scroll', () => {
-  let current = '';
-  sections.forEach(s => {
-    if (window.scrollY >= s.offsetTop - 200) current = s.id;
-  });
-  navLinks.forEach(a => {
-    a.classList.remove('active');
-    if (a.getAttribute('href') === '#' + current) a.classList.add('active');
-  });
-});
-
-// ---- TYPING ----
-const phrases = [
-  'Building MERN Stack Applications',
-  'Designing RESTful APIs',
-  'Creating Admin Dashboards',
-  'Deploying Production Apps',
-  'Optimizing Performance by 35%'
-];
-let pi = 0, ci = 0, deleting = false;
-function type() {
-  const el = document.getElementById('typed');
-  if (!el) return;
-  const phrase = phrases[pi];
-  if (!deleting) {
-    el.textContent = phrase.slice(0, ++ci);
-    if (ci === phrase.length) { deleting = true; setTimeout(type, 2200); return; }
-  } else {
-    el.textContent = phrase.slice(0, --ci);
-    if (ci === 0) { deleting = false; pi = (pi + 1) % phrases.length; }
-  }
-  setTimeout(type, deleting ? 40 : 75);
-}
-type();
-
-// ---- SCROLL REVEAL ----
-const observer = new IntersectionObserver((entries) => {
-  entries.forEach(e => {
-    if (e.isIntersecting) {
-      e.target.classList.add('visible');
-      // Animate lang bars
-      const bars = e.target.querySelectorAll('.lang-bar');
-      bars.forEach(b => b.classList.add('visible'));
-    }
-  });
-}, { threshold: 0.1 });
-document.querySelectorAll('.reveal, .timeline-item, .lang-bar').forEach(el => observer.observe(el));
-
-// Also trigger lang bars when github section is visible
-const ghSection = document.getElementById('github');
-const ghObs = new IntersectionObserver((entries) => {
-  entries.forEach(e => {
-    if (e.isIntersecting) {
-      document.querySelectorAll('.lang-bar').forEach(b => b.classList.add('visible'));
-    }
-  });
-}, { threshold: 0.2 });
-if (ghSection) ghObs.observe(ghSection);
-
-// ---- COUNTER ANIMATION ----
-function animateCounter(el, target, suffix = '') {
-  let start = 0;
-  const duration = 2000;
-  const step = (timestamp) => {
-    if (!start) start = timestamp;
-    const progress = Math.min((timestamp - start) / duration, 1);
-    const eased = 1 - Math.pow(1 - progress, 3);
-    const current = Math.round(eased * target);
-    el.textContent = current >= 1000 ? (current >= 1000 ? current.toLocaleString() : current) + '+' : current + (suffix || '');
-    if (progress < 1) requestAnimationFrame(step);
-    else el.textContent = target >= 1000 ? target.toLocaleString() + '+' : target + (suffix || '');
-  };
-  requestAnimationFrame(step);
-}
-const statsObs = new IntersectionObserver((entries) => {
-  entries.forEach(e => {
-    if (e.isIntersecting) {
-      document.querySelectorAll('.stat-num[data-count]').forEach(el => {
-        animateCounter(el, parseInt(el.dataset.count));
-      });
-      statsObs.disconnect();
-    }
-  });
-}, { threshold: 0.5 });
-const heroStats = document.querySelector('.hero-stats');
-if (heroStats) statsObs.observe(heroStats);
-
-// ---- SKILLS FILTER ----
-function filterSkills(cat, btn) {
-  document.querySelectorAll('.tab-btn').forEach(b => b.classList.remove('active'));
-  btn.classList.add('active');
-  document.querySelectorAll('.skill-card').forEach(c => {
-    if (cat === 'all' || c.dataset.cat === cat) {
-      c.style.display = '';
-      c.style.animation = 'fadeInUp 0.4s ease';
-    } else {
-      c.style.display = 'none';
-    }
-  });
-}
-
-// ---- CONTRIBUTION GRID ----
-const grid = document.getElementById('contribGrid');
-if (grid) {
-  const levels = [0, 0, 0, 1, 1, 1, 2, 2, 3, 4];
-  for (let i = 0; i < 52 * 7; i++) {
-    const cell = document.createElement('div');
-    cell.className = 'contrib-cell';
-    if (Math.random() > 0.45) {
-      const l = levels[Math.floor(Math.random() * levels.length)];
-      if (l > 0) cell.classList.add('l' + l);
-    }
-    grid.appendChild(cell);
-  }
-}
-
-// ---- GITHUB API ----
-fetch('https://api.github.com/users/pratik-walunj')
-  .then(r => r.json())
-  .then(data => {
-    const el = document.getElementById('ghRepos');
-    if (el && data.public_repos) el.textContent = data.public_repos + '+';
-  })
-  .catch(() => {
-    const el = document.getElementById('ghRepos');
-    if (el) el.textContent = '10+';
-  });
-
-// ---- EMAIL FORM ----
-function sendEmail() {
-  const name = document.getElementById('fname').value.trim();
-  const email = document.getElementById('femail').value.trim();
-  const subject = document.getElementById('fsubject').value.trim();
-  const message = document.getElementById('fmessage').value.trim();
-  const note = document.getElementById('formNote');
-  if (!name || !email || !message) {
-    note.textContent = '⚠ Please fill in all required fields.';
-    note.style.color = '#f87171';
-    return;
-  }
-  const mailto = `mailto:pratikwalunj487@gmail.com?subject=${encodeURIComponent(subject || 'Portfolio Inquiry from ' + name)}&body=${encodeURIComponent('Name: ' + name + '\nEmail: ' + email + '\n\n' + message)}`;
-  window.location.href = mailto;
-  note.textContent = '✓ Opening your email client...';
-  note.style.color = '#4ade80';
-}
-</script>
+<script src="js/main.js" defer></script>
 </body>
 </html>
